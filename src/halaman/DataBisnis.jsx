@@ -1,12 +1,13 @@
 import React, { useState, useEffect } from 'react';
-import { MdAdd, MdSearch, MdVisibility, MdDelete } from 'react-icons/md';
+import { MdAdd, MdSearch, MdVisibility, MdDelete, MdDeleteForever } from 'react-icons/md';
 import { FaWhatsapp, FaInstagram, FaMapMarkerAlt, FaSlash } from 'react-icons/fa';
 import Swal from 'sweetalert2';
 import { 
   ambilSemuaBisnis, 
   tambahBisnis, 
   perbaruiBisnis, 
-  hapusBisnis 
+  hapusBisnis,
+  hapusSemuaBisnis
 } from '../layanan/layananBisnis';
 import ModalDetail from '../komponen/ModalDetail';
 import ModalTambahEdit from '../komponen/ModalTambahEdit';
@@ -31,6 +32,25 @@ function DataBisnis() {
   const [bukaModalTambahEdit, setBukaModalTambahEdit] = useState(false);
   const [modeEdit, setModeEdit] = useState(false);
 
+  // Dapatkan daftar provinsi unik yang ada di database (hanya yang pernah di-scrape/ditambahkan)
+  const provinsiTersedia = Array.from(
+    new Set(
+      dataBisnis
+        .map(item => item.provinsi)
+        .filter(p => p && p.trim() !== '')
+    )
+  ).sort();
+
+  // Dapatkan daftar kategori unik berdasarkan provinsi yang dipilih
+  const kategoriTersedia = Array.from(
+    new Set(
+      dataBisnis
+        .filter(item => filterProvinsi === 'Semua Provinsi' || item.provinsi === filterProvinsi)
+        .map(item => item.kategori)
+        .filter(k => k && k.trim() !== '')
+    )
+  ).sort();
+
   // Fungsi untuk memuat semua data bisnis
   const muatData = async () => {
     setLoading(true);
@@ -47,6 +67,17 @@ function DataBisnis() {
   useEffect(() => {
     muatData();
   }, []);
+
+  // Validasi filter kategori jika provinsi berubah agar tidak stuck pada kategori yang tidak ada
+  useEffect(() => {
+    if (filterProvinsi !== 'Semua Provinsi') {
+      const match = dataBisnis.filter(item => item.provinsi === filterProvinsi);
+      const categories = Array.from(new Set(match.map(item => item.kategori).filter(Boolean)));
+      if (filterKategori !== 'Semua Kategori' && !categories.includes(filterKategori)) {
+        setFilterKategori('Semua Kategori');
+      }
+    }
+  }, [filterProvinsi, dataBisnis, filterKategori]);
 
   // Handler untuk menyimpan data (tambah baru atau edit)
   const handleSimpanData = async (dataForm) => {
@@ -115,6 +146,46 @@ function DataBisnis() {
         color: '#fff'
       });
     }
+  };
+
+  // Handler untuk menghapus seluruh data bisnis secara instan
+  const handleHapusSemuaData = async () => {
+    Swal.fire({
+      title: 'Apakah Anda yakin?',
+      text: 'Tindakan ini akan menghapus seluruh data target bisnis dari database dan LocalStorage secara permanen!',
+      icon: 'warning',
+      showCancelButton: true,
+      confirmButtonColor: '#ef4444',
+      cancelButtonColor: '#475569',
+      confirmButtonText: 'Ya, Hapus Semua!',
+      cancelButtonText: 'Batalkan',
+      background: '#1e293b',
+      color: '#fff'
+    }).then(async (result) => {
+      if (result.isConfirmed) {
+        try {
+          await hapusSemuaBisnis();
+          Swal.fire({
+            title: 'Berhasil!',
+            text: 'Seluruh data bisnis telah berhasil dihapus.',
+            icon: 'success',
+            confirmButtonColor: '#3b82f6',
+            background: '#1e293b',
+            color: '#fff'
+          });
+          muatData();
+        } catch (error) {
+          Swal.fire({
+            title: 'Gagal!',
+            text: error.message || 'Terjadi kesalahan saat menghapus data.',
+            icon: 'error',
+            confirmButtonColor: '#ef4444',
+            background: '#1e293b',
+            color: '#fff'
+          });
+        }
+      }
+    });
   };
 
   // Handler untuk menghapus data bisnis
@@ -216,17 +287,27 @@ function DataBisnis() {
             Kelola data bisnis/usaha, ubah status penawaran web dan lakukan pemfilteran
           </p>
         </div>
-        <button
-          onClick={() => {
-            setModeEdit(false);
-            setBisnisTerpilih(null);
-            setBukaModalTambahEdit(true);
-          }}
-          className="flex items-center gap-2 px-5 py-2.5 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white font-semibold rounded-xl shadow-lg shadow-indigo-500/20 transition-all hover:scale-[1.02] active:scale-[0.98]"
-        >
-          <MdAdd className="text-xl" />
-          <span>Tambah Bisnis</span>
-        </button>
+        <div className="flex gap-3">
+          <button
+            onClick={handleHapusSemuaData}
+            className="flex items-center gap-2 px-5 py-2.5 bg-red-600/10 hover:bg-red-600/20 border border-red-500/25 hover:border-red-500/55 text-red-400 font-semibold rounded-xl shadow-lg transition-all active:scale-[0.98]"
+          >
+            <MdDeleteForever className="text-xl" />
+            <span>Hapus Semua</span>
+          </button>
+          
+          <button
+            onClick={() => {
+              setModeEdit(false);
+              setBisnisTerpilih(null);
+              setBukaModalTambahEdit(true);
+            }}
+            className="flex items-center gap-2 px-5 py-2.5 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white font-semibold rounded-xl shadow-lg shadow-indigo-500/20 transition-all hover:scale-[1.02] active:scale-[0.98]"
+          >
+            <MdAdd className="text-xl" />
+            <span>Tambah Bisnis</span>
+          </button>
+        </div>
       </div>
 
       {/* Kontainer Daftar Target Bisnis */}
@@ -253,30 +334,24 @@ function DataBisnis() {
           <select 
             value={filterProvinsi}
             onChange={(e) => setFilterProvinsi(e.target.value)}
-            className="bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-slate-300 focus:outline-none focus:border-blue-500 transition-all"
+            className="bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-slate-300 focus:outline-none focus:border-blue-500 transition-all capitalize"
           >
             <option value="Semua Provinsi">Semua Provinsi</option>
-            <option value="Jawa Timur">Jawa Timur</option>
-            <option value="DKI Jakarta">DKI Jakarta</option>
-            <option value="Jawa Barat">Jawa Barat</option>
-            <option value="Jawa Tengah">Jawa Tengah</option>
-            <option value="Bali">Bali</option>
-            <option value="DI Yogyakarta">DI Yogyakarta</option>
+            {provinsiTersedia.map(prov => (
+              <option key={prov} value={prov}>{prov}</option>
+            ))}
           </select>
 
           {/* Saringan Kategori */}
           <select 
             value={filterKategori}
             onChange={(e) => setFilterKategori(e.target.value)}
-            className="bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-slate-300 focus:outline-none focus:border-blue-500 transition-all"
+            className="bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-slate-300 focus:outline-none focus:border-blue-500 transition-all capitalize"
           >
             <option value="Semua Kategori">Semua Kategori</option>
-            <option value="Kuliner">Kuliner</option>
-            <option value="Fashion">Fashion</option>
-            <option value="Jasa">Jasa</option>
-            <option value="Ritel">Ritel</option>
-            <option value="Kerajinan">Kerajinan</option>
-            <option value="Kesehatan">Kesehatan</option>
+            {kategoriTersedia.map(kat => (
+              <option key={kat} value={kat}>{kat}</option>
+            ))}
           </select>
 
           {/* Saringan Status Website */}
@@ -409,13 +484,35 @@ function DataBisnis() {
                       
                       {/* Status Web */}
                       <td className="p-4">
-                        <span className={`inline-flex px-2.5 py-0.5 rounded-lg text-xs font-semibold ${
-                          item.website_status === 'Sudah Punya' 
-                            ? 'bg-emerald-500/10 text-emerald-400 border border-emerald-500/20' 
-                            : 'bg-amber-500/10 text-amber-450 border border-amber-500/20'
-                        }`}>
-                          {item.website_status}
-                        </span>
+                        {(() => {
+                          const status = item.website_status;
+                          if (!status || status === 'Belum Punya') {
+                            return (
+                              <span className="inline-flex px-2.5 py-0.5 rounded-lg text-xs font-semibold bg-amber-500/10 text-amber-450 border border-amber-500/20">
+                                Belum Punya
+                              </span>
+                            );
+                          }
+                          const isUrl = status.startsWith('http://') || status.startsWith('https://');
+                          return (
+                            <div className="flex flex-col gap-1 items-start">
+                              <span className="inline-flex px-2.5 py-0.5 rounded-lg text-[11px] font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+                                Sudah Punya
+                              </span>
+                              {isUrl && (
+                                <a
+                                  href={status}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className="text-[11px] text-blue-400 hover:text-blue-300 hover:underline font-semibold"
+                                  title={status}
+                                >
+                                  Kunjungi Web
+                                </a>
+                              )}
+                            </div>
+                          );
+                        })()}
                       </td>
                       
                       {/* Penawaran (Dropdown Inline untuk Kemudahan Edit) */}

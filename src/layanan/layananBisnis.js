@@ -1,87 +1,11 @@
 import { klienSupabase } from './klienSupabase';
 
-// Data bawaan untuk simulasi dan fallback jika database kosong/tidak terhubung
-const dataBawaan = [
-  {
-    id: "biz-1",
-    nama: "Bakso Beranak Pak Joko",
-    owner: "Pak Joko",
-    kategori: "Kuliner",
-    phone: "081234567890",
-    instagram: "bakso_joko",
-    maps: "https://maps.google.com/?q=Bakso+Beranak+Pak+Joko",
-    provinsi: "Jawa Timur",
-    website_status: "Belum Punya",
-    pitch_status: "Dalam Proses"
-  },
-  {
-    id: "biz-2",
-    nama: "Butik Kebaya Cantik",
-    owner: "Bu Retno",
-    kategori: "Fashion",
-    phone: "082345678901",
-    instagram: "butik_kebaya_cantik",
-    maps: "https://maps.google.com/?q=Butik+Kebaya+Cantik",
-    provinsi: "DKI Jakarta",
-    website_status: "Belum Punya",
-    pitch_status: "Deal"
-  },
-  {
-    id: "biz-3",
-    nama: "Bengkel Motor Jaya",
-    owner: "Mas Rudi",
-    kategori: "Jasa",
-    phone: "083456789012",
-    instagram: "",
-    maps: "https://maps.google.com/?q=Bengkel+Motor+Jaya",
-    provinsi: "Jawa Barat",
-    website_status: "Belum Punya",
-    pitch_status: "Belum Ditawari"
-  },
-  {
-    id: "biz-4",
-    nama: "Kerajinan Rotan Malang",
-    owner: "Pak Hendra",
-    kategori: "Kerajinan",
-    phone: "084567890123",
-    instagram: "rotan_malang",
-    maps: "https://maps.google.com/?q=Kerajinan+Rotan+Malang",
-    provinsi: "Bali",
-    website_status: "Sudah Punya",
-    pitch_status: "Deal"
-  },
-  {
-    id: "biz-5",
-    nama: "Toko Sembako Barokah",
-    owner: "Hj. Aminah",
-    kategori: "Ritel",
-    phone: "085678901234",
-    instagram: "",
-    maps: "https://maps.google.com/?q=Toko+Sembako+Barokah",
-    provinsi: "DKI Jakarta",
-    website_status: "Belum Punya",
-    pitch_status: "Ditolak"
-  },
-  {
-    id: "biz-6",
-    nama: "Salon Rias Ayu",
-    owner: "Mba Ayu",
-    kategori: "Jasa",
-    phone: "086789012345",
-    instagram: "salon_rias_ayu",
-    maps: "https://maps.google.com/?q=Salon+Rias+Ayu",
-    provinsi: "Jawa Timur",
-    website_status: "Belum Punya",
-    pitch_status: "Dalam Proses"
-  }
-];
-
 // Fungsi pembantu untuk mendapatkan data dari LocalStorage
 const dapatkanDataLokal = () => {
   const data = localStorage.getItem('data_bisnis');
   if (!data) {
-    localStorage.setItem('data_bisnis', JSON.stringify(dataBawaan));
-    return dataBawaan;
+    localStorage.setItem('data_bisnis', JSON.stringify([]));
+    return [];
   }
   return JSON.parse(data);
 };
@@ -106,33 +30,31 @@ export const ambilSemuaBisnis = async () => {
       return dapatkanDataLokal();
     }
 
-    // Jika Supabase kosong, mari kita isi dengan data bawaan untuk simulasi awal
-    if (!data || data.length === 0) {
-      console.log('Supabase kosong, menginisialisasi dengan data bawaan...');
-      const dataLokal = dapatkanDataLokal();
-      for (const item of dataLokal) {
-        await klienSupabase.from('bisnis').insert({
-          id: item.id,
-          nama: item.nama,
-          owner: item.owner,
-          kategori: item.kategori,
-          phone: item.phone,
-          instagram: item.instagram,
-          maps: item.maps,
-          provinsi: item.provinsi,
-          website_status: item.website_status,
-          pitch_status: item.pitch_status
-        });
-      }
-      return dataLokal;
-    }
-
-    return data;
+    return data || [];
   } catch (err) {
     console.error('Terjadi kesalahan saat memuat data:', err);
     return dapatkanDataLokal();
   }
 };
+
+/**
+ * Menghapus seluruh data bisnis di Supabase dan LocalStorage.
+ */
+export const hapusSemuaBisnis = async () => {
+  localStorage.removeItem('data_bisnis');
+  try {
+    const { error } = await klienSupabase
+      .from('bisnis')
+      .delete()
+      .neq('id', 'placeholder_non_existent');
+    if (error) throw error;
+  } catch (err) {
+    console.error('Kesalahan koneksi saat menghapus semua data:', err);
+    throw err;
+  }
+  return true;
+};
+
 
 /**
  * Menambahkan data bisnis baru ke Supabase dan LocalStorage.

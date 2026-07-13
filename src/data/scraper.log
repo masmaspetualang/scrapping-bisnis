@@ -1,0 +1,575 @@
+{"level":"info","message":"Express server running on http://localhost:5001","service":"business-scraper","timestamp":"2026-07-13 23:39:46"}
+{"level":"info","message":"Memulai engine scraping...","service":"business-scraper","timestamp":"2026-07-13 23:40:01"}
+{"level":"info","message":"Ditemukan 396 tugas pencarian wilayah/kategori tersisa.","service":"business-scraper","timestamp":"2026-07-13 23:40:01"}
+{"level":"info","message":"Menjalankan 2 worker secara paralel.","service":"business-scraper","timestamp":"2026-07-13 23:40:01"}
+{"level":"info","message":"[WORKER] Membuka browser untuk mencari: \"restaurant di Jakarta Pusat, DKI Jakarta\"","service":"business-scraper","timestamp":"2026-07-13 23:40:01"}
+{"level":"info","message":"[WORKER] Membuka browser untuk mencari: \"hotel di Jakarta Pusat, DKI Jakarta\"","service":"business-scraper","timestamp":"2026-07-13 23:40:01"}
+{"level":"warn","message":"Kesalahan terdeteksi: browserType.launch: Executable doesn't exist at C:\\Users\\Lenovo\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1228\\chrome-headless-shell-win64\\chrome-headless-shell.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝. Mengulangi dalam 2000ms...","service":"business-scraper","timestamp":"2026-07-13 23:40:01"}
+{"level":"warn","message":"Kesalahan terdeteksi: browserType.launch: Executable doesn't exist at C:\\Users\\Lenovo\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1228\\chrome-headless-shell-win64\\chrome-headless-shell.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝. Mengulangi dalam 2000ms...","service":"business-scraper","timestamp":"2026-07-13 23:40:01"}
+{"level":"info","message":"[WORKER] Membuka browser untuk mencari: \"restaurant di Jakarta Pusat, DKI Jakarta\"","service":"business-scraper","timestamp":"2026-07-13 23:40:03"}
+{"level":"info","message":"[WORKER] Membuka browser untuk mencari: \"hotel di Jakarta Pusat, DKI Jakarta\"","service":"business-scraper","timestamp":"2026-07-13 23:40:03"}
+{"level":"warn","message":"Kesalahan terdeteksi: browserType.launch: Executable doesn't exist at C:\\Users\\Lenovo\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1228\\chrome-headless-shell-win64\\chrome-headless-shell.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝. Mengulangi dalam 4000ms...","service":"business-scraper","timestamp":"2026-07-13 23:40:03"}
+{"level":"warn","message":"Kesalahan terdeteksi: browserType.launch: Executable doesn't exist at C:\\Users\\Lenovo\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1228\\chrome-headless-shell-win64\\chrome-headless-shell.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝. Mengulangi dalam 4000ms...","service":"business-scraper","timestamp":"2026-07-13 23:40:03"}
+{"level":"info","message":"[WORKER] Membuka browser untuk mencari: \"restaurant di Jakarta Pusat, DKI Jakarta\"","service":"business-scraper","timestamp":"2026-07-13 23:40:07"}
+{"level":"info","message":"[WORKER] Membuka browser untuk mencari: \"hotel di Jakarta Pusat, DKI Jakarta\"","service":"business-scraper","timestamp":"2026-07-13 23:40:07"}
+{"level":"warn","message":"Kesalahan terdeteksi: browserType.launch: Executable doesn't exist at C:\\Users\\Lenovo\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1228\\chrome-headless-shell-win64\\chrome-headless-shell.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝. Mengulangi dalam 8000ms...","service":"business-scraper","timestamp":"2026-07-13 23:40:07"}
+{"level":"warn","message":"Kesalahan terdeteksi: browserType.launch: Executable doesn't exist at C:\\Users\\Lenovo\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1228\\chrome-headless-shell-win64\\chrome-headless-shell.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝. Mengulangi dalam 8000ms...","service":"business-scraper","timestamp":"2026-07-13 23:40:07"}
+{"level":"info","message":"Sinyal berhenti diterima. Menunggu worker menyelesaikan tugas saat ini...","service":"business-scraper","timestamp":"2026-07-13 23:40:11"}
+{"level":"info","message":"[WORKER] Membuka browser untuk mencari: \"restaurant di Jakarta Pusat, DKI Jakarta\"","service":"business-scraper","timestamp":"2026-07-13 23:40:15"}
+{"level":"info","message":"[WORKER] Membuka browser untuk mencari: \"hotel di Jakarta Pusat, DKI Jakarta\"","service":"business-scraper","timestamp":"2026-07-13 23:40:15"}
+{"level":"error","message":"Tugas gagal setelah percobaan ulang maksimal [restaurant di Jakarta Pusat]: browserType.launch: Executable doesn't exist at C:\\Users\\Lenovo\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1228\\chrome-headless-shell-win64\\chrome-headless-shell.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝","service":"business-scraper","timestamp":"2026-07-13 23:40:15"}
+{"level":"error","message":"Tugas gagal setelah percobaan ulang maksimal [hotel di Jakarta Pusat]: browserType.launch: Executable doesn't exist at C:\\Users\\Lenovo\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1228\\chrome-headless-shell-win64\\chrome-headless-shell.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝","service":"business-scraper","timestamp":"2026-07-13 23:40:15"}
+{"level":"info","message":"Proses scraping telah dinonaktifkan.","service":"business-scraper","timestamp":"2026-07-13 23:40:15"}
+{"level":"info","message":"Express server running on http://localhost:5001","service":"business-scraper","timestamp":"2026-07-13 23:47:09"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-13 23:48:04"}
+{"level":"info","message":"Memulai scraper untuk: \"salon\" di wilayah \"yogyakarta\" (Target: 5 data)","service":"business-scraper","timestamp":"2026-07-13 23:48:04"}
+{"level":"info","message":"[WORKER] Membuka browser untuk query: \"salon di yogyakarta\"","service":"business-scraper","timestamp":"2026-07-13 23:48:04"}
+{"level":"info","message":"Mesin browser ditutup. Scraper kembali nonaktif.","service":"business-scraper","timestamp":"2026-07-13 23:48:19"}
+{"level":"error","message":"Fatal error pada proses scraping: page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('input#searchboxinput') to be visible\u001b[22m\n","service":"business-scraper","timestamp":"2026-07-13 23:48:19"}
+{"level":"info","message":"Melanjutkan progres pencarian terakhir yang tertunda di indeks ke-0...","service":"business-scraper","timestamp":"2026-07-13 23:49:34"}
+{"level":"info","message":"Memulai scraper untuk: \"salon\" di wilayah \"yogyakarta\" (Target: 5 data)","service":"business-scraper","timestamp":"2026-07-13 23:49:34"}
+{"level":"info","message":"[WORKER] Membuka browser untuk query: \"salon di yogyakarta\"","service":"business-scraper","timestamp":"2026-07-13 23:49:34"}
+{"level":"info","message":"Mesin browser ditutup. Scraper kembali nonaktif.","service":"business-scraper","timestamp":"2026-07-13 23:49:45"}
+{"level":"error","message":"Fatal error pada proses scraping: page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('input#searchboxinput') to be visible\u001b[22m\n","service":"business-scraper","timestamp":"2026-07-13 23:49:45"}
+{"level":"info","message":"Melanjutkan progres pencarian terakhir yang tertunda di indeks ke-0...","service":"business-scraper","timestamp":"2026-07-13 23:51:24"}
+{"level":"info","message":"Memulai scraper untuk: \"salon\" di wilayah \"yogyakarta\" (Target: 5 data)","service":"business-scraper","timestamp":"2026-07-13 23:51:24"}
+{"level":"info","message":"[WORKER] Membuka browser untuk query: \"salon di yogyakarta\"","service":"business-scraper","timestamp":"2026-07-13 23:51:24"}
+{"level":"info","message":"Mesin browser ditutup. Scraper kembali nonaktif.","service":"business-scraper","timestamp":"2026-07-13 23:51:34"}
+{"level":"error","message":"Fatal error pada proses scraping: page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('input#searchboxinput') to be visible\u001b[22m\n","service":"business-scraper","timestamp":"2026-07-13 23:51:34"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-13 23:54:31"}
+{"level":"info","message":"Memulai scraper untuk: \"salon\" di wilayah \"Yogyakarta\" (Target: 5 data)","service":"business-scraper","timestamp":"2026-07-13 23:54:31"}
+{"level":"info","message":"[WORKER] Membuka browser untuk query: \"salon di Yogyakarta\"","service":"business-scraper","timestamp":"2026-07-13 23:54:31"}
+{"level":"info","message":"Mesin browser ditutup. Scraper kembali nonaktif.","service":"business-scraper","timestamp":"2026-07-13 23:54:42"}
+{"level":"error","message":"Fatal error pada proses scraping: page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('input#searchboxinput') to be visible\u001b[22m\n","service":"business-scraper","timestamp":"2026-07-13 23:54:42"}
+{"level":"info","message":"Melanjutkan progres pencarian terakhir yang tertunda di indeks ke-0...","service":"business-scraper","timestamp":"2026-07-13 23:56:35"}
+{"level":"info","message":"Memulai scraper untuk: \"salon\" di wilayah \"Yogyakarta\" (Target: 5 data)","service":"business-scraper","timestamp":"2026-07-13 23:56:35"}
+{"level":"info","message":"[WORKER] Membuka browser untuk query: \"salon di Yogyakarta\"","service":"business-scraper","timestamp":"2026-07-13 23:56:35"}
+{"level":"info","message":"Mesin browser ditutup. Scraper kembali nonaktif.","service":"business-scraper","timestamp":"2026-07-13 23:56:46"}
+{"level":"error","message":"Fatal error pada proses scraping: page.waitForSelector: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('input#searchboxinput') to be visible\u001b[22m\n","service":"business-scraper","timestamp":"2026-07-13 23:56:46"}
+{"level":"info","message":"Express server running on http://localhost:5001","service":"business-scraper","timestamp":"2026-07-13 23:57:08"}
+{"level":"info","message":"Melanjutkan progres pencarian terakhir yang tertunda di indeks ke-0...","service":"business-scraper","timestamp":"2026-07-13 23:57:21"}
+{"level":"info","message":"Memulai scraper untuk: \"salon\" di wilayah \"Yogyakarta\" (Target: 5 data)","service":"business-scraper","timestamp":"2026-07-13 23:57:21"}
+{"level":"info","message":"[WORKER] Meluncurkan browser Chromium...","service":"business-scraper","timestamp":"2026-07-13 23:57:21"}
+{"level":"info","message":"[WORKER] Navigasi ke URL pencarian Google Maps: https://www.google.com/maps/search/salon%20di%20Yogyakarta","service":"business-scraper","timestamp":"2026-07-13 23:57:21"}
+{"level":"info","message":"[WORKER] Menunggu jeda halaman (3 detik)...","service":"business-scraper","timestamp":"2026-07-13 23:57:22"}
+{"level":"info","message":"[WORKER] URL Halaman saat ini: https://www.google.com/maps/search/salon%20di%20Yogyakarta","service":"business-scraper","timestamp":"2026-07-13 23:57:25"}
+{"level":"info","message":"[WORKER] Mencari elemen hasil penambangan...","service":"business-scraper","timestamp":"2026-07-13 23:57:25"}
+{"level":"info","message":"[WORKER] Elemen link bisnis /maps/place/ berhasil ditemukan.","service":"business-scraper","timestamp":"2026-07-13 23:57:25"}
+{"level":"info","message":"[WORKER] Keberadaan panel feed pencarian: true","service":"business-scraper","timestamp":"2026-07-13 23:57:25"}
+{"level":"info","message":"[WORKER] Memulai scrolling panel hasil untuk memuat lebih banyak data...","service":"business-scraper","timestamp":"2026-07-13 23:57:25"}
+{"level":"info","message":"[WORKER] Gulir halaman ke bawah (percobaan ke-1/5)...","service":"business-scraper","timestamp":"2026-07-13 23:57:25"}
+{"level":"info","message":"[WORKER] Gulir halaman ke bawah (percobaan ke-2/5)...","service":"business-scraper","timestamp":"2026-07-13 23:57:27"}
+{"level":"info","message":"[WORKER] Gulir halaman ke bawah (percobaan ke-3/5)...","service":"business-scraper","timestamp":"2026-07-13 23:57:29"}
+{"level":"info","message":"[WORKER] Gulir halaman ke bawah (percobaan ke-4/5)...","service":"business-scraper","timestamp":"2026-07-13 23:57:31"}
+{"level":"info","message":"[WORKER] Gulir halaman ke bawah (percobaan ke-5/5)...","service":"business-scraper","timestamp":"2026-07-13 23:57:33"}
+{"level":"info","message":"[WORKER] Menemukan total 32 tempat potensial.","service":"business-scraper","timestamp":"2026-07-13 23:57:35"}
+{"level":"info","message":"[WORKER] Memproses item ke-1/32...","service":"business-scraper","timestamp":"2026-07-13 23:57:35"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-1...","service":"business-scraper","timestamp":"2026-07-13 23:57:35"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-1...","service":"business-scraper","timestamp":"2026-07-13 23:57:36"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-13 23:57:36"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"Alfa Salon Yogyakarta\"","service":"business-scraper","timestamp":"2026-07-13 23:57:38"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"Jl. Krapyak Wetan Gg. Kamboja No.Rt 10, Krapyak Wetan, Panggungharjo, Kec. Sewon, Kabupaten Bantul, Daerah Istimewa Yogyakarta 55188\"","service":"business-scraper","timestamp":"2026-07-13 23:57:38"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/Alfa+Salon+Yogyakarta/@-7.8302216,110.291691,13z/data=!4m11!1m3!2m2!1ssalon+di+Yogyakarta!6e1!3m6!1s0x2e7a57a00f55e221:0x3541cd6c7ec58cc6!8m2!3d-7.8302216!4d110.3637888!15sChNzYWxvbiBkaSBZb2d5YWthcnRhWhUiE3NhbG9uIGRpIHlvZ3lha2FydGGSAQxiZWF1dHlfc2Fsb26aASNDaFpEU1VoTk1HOW5TMFZKUTBGblNVUlNhRjh5TFdGbkVBReABAPoBBAgAED8!16s%2Fg%2F11f7psjmbr?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-13 23:57:38"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"Alfa Salon Yogyakarta\"...","service":"business-scraper","timestamp":"2026-07-13 23:57:38"}
+{"level":"info","message":"  [DEBUG-DB] Data baru (tidak duplikat).","service":"business-scraper","timestamp":"2026-07-13 23:57:39"}
+{"level":"info","message":"  [DEBUG] Telepon terekstrak: \"089626688806\"","service":"business-scraper","timestamp":"2026-07-13 23:57:39"}
+{"level":"info","message":"  [DEBUG] Website terekstrak: \"https://www.lorealsalonshop.co.id/public/index/15708\"","service":"business-scraper","timestamp":"2026-07-13 23:57:39"}
+{"level":"info","message":"  [DEBUG] Instagram terekstrak: \"\"","service":"business-scraper","timestamp":"2026-07-13 23:57:39"}
+{"level":"info","message":"  [DEBUG] Menyimpan data ke Supabase...","service":"business-scraper","timestamp":"2026-07-13 23:57:39"}
+{"level":"info","message":"  [SIMPAN] Berhasil menambang bisnis: \"Alfa Salon Yogyakarta\" | WA: 089626688806 | Web: https://www.lorealsalonshop.co.id/public/index/15708","service":"business-scraper","timestamp":"2026-07-13 23:57:40"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-13 23:57:40"}
+{"level":"info","message":"[WORKER] Memproses item ke-2/32...","service":"business-scraper","timestamp":"2026-07-13 23:57:40"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-2...","service":"business-scraper","timestamp":"2026-07-13 23:57:40"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-2...","service":"business-scraper","timestamp":"2026-07-13 23:57:40"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-13 23:57:40"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"Flaurent Salon Timoho\"","service":"business-scraper","timestamp":"2026-07-13 23:57:43"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"Gg. Pusponyidro No.41, Muja Muju, Kec. Umbulharjo, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55165\"","service":"business-scraper","timestamp":"2026-07-13 23:57:43"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/Flaurent+Salon+Timoho/@-7.8302216,110.291691,13z/data=!4m11!1m3!2m2!1ssalon+di+Yogyakarta!6e1!3m6!1s0x2e7a5762ea1505f5:0x19d1313509ecdde1!8m2!3d-7.7960723!4d110.3919636!15sChNzYWxvbiBkaSBZb2d5YWthcnRhWhUiE3NhbG9uIGRpIHlvZ3lha2FydGGSAQxiZWF1dHlfc2Fsb26aAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnhCTVdSck5XeFpWMVpEVG14YU1HUjZhM2RXUm1Nd1YxUlJNVkZXUlJBQuABAPoBBAgAEEI!16s%2Fg%2F11g6yrckbp?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-13 23:57:43"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"Flaurent Salon Timoho\"...","service":"business-scraper","timestamp":"2026-07-13 23:57:43"}
+{"level":"info","message":"  [DEBUG-DB] Data baru (tidak duplikat).","service":"business-scraper","timestamp":"2026-07-13 23:57:44"}
+{"level":"info","message":"  [DEBUG] Telepon terekstrak: \"087731391777\"","service":"business-scraper","timestamp":"2026-07-13 23:57:44"}
+{"level":"info","message":"  [DEBUG] Website terekstrak: \"Belum Punya\"","service":"business-scraper","timestamp":"2026-07-13 23:57:44"}
+{"level":"info","message":"  [DEBUG] Instagram terekstrak: \"\"","service":"business-scraper","timestamp":"2026-07-13 23:57:44"}
+{"level":"info","message":"  [DEBUG] Menyimpan data ke Supabase...","service":"business-scraper","timestamp":"2026-07-13 23:57:44"}
+{"level":"info","message":"  [SIMPAN] Berhasil menambang bisnis: \"Flaurent Salon Timoho\" | WA: 087731391777 | Web: Belum Punya","service":"business-scraper","timestamp":"2026-07-13 23:57:44"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-13 23:57:44"}
+{"level":"info","message":"[WORKER] Memproses item ke-3/32...","service":"business-scraper","timestamp":"2026-07-13 23:57:44"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-3...","service":"business-scraper","timestamp":"2026-07-13 23:57:44"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-3...","service":"business-scraper","timestamp":"2026-07-13 23:57:44"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-13 23:57:44"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"Flaurent Salon Sagan (Khusus Wanita)\"","service":"business-scraper","timestamp":"2026-07-13 23:57:47"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"Jl. Candrakirana No.4, Terban, Kec. Gondokusuman, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55223\"","service":"business-scraper","timestamp":"2026-07-13 23:57:47"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/Flaurent+Salon+Sagan+(Khusus+Wanita)/@-7.8302216,110.291691,13z/data=!4m11!1m3!2m2!1ssalon+di+Yogyakarta!6e1!3m6!1s0x2e7a58336b283369:0x55ab47902fc4ef86!8m2!3d-7.7813645!4d110.3769329!15sChNzYWxvbiBkaSBZb2d5YWthcnRhWhUiE3NhbG9uIGRpIHlvZ3lha2FydGGSAQxiZWF1dHlfc2Fsb26aAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnQ0ZVZZeVpGbFdTRXBIVjBoS2VGUllXbHBrYldSd1ZXczFSRmd6WXhBQuABAPoBBAgKEEA!16s%2Fg%2F11hcg92dcy?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-13 23:57:47"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"Flaurent Salon Sagan (Khusus Wanita)\"...","service":"business-scraper","timestamp":"2026-07-13 23:57:47"}
+{"level":"info","message":"  [DEBUG-DB] Data baru (tidak duplikat).","service":"business-scraper","timestamp":"2026-07-13 23:57:48"}
+{"level":"info","message":"  [DEBUG] Telepon terekstrak: \"087731391779\"","service":"business-scraper","timestamp":"2026-07-13 23:57:48"}
+{"level":"info","message":"  [DEBUG] Website terekstrak: \"Belum Punya\"","service":"business-scraper","timestamp":"2026-07-13 23:57:48"}
+{"level":"info","message":"  [DEBUG] Instagram terekstrak: \"\"","service":"business-scraper","timestamp":"2026-07-13 23:57:48"}
+{"level":"info","message":"  [DEBUG] Menyimpan data ke Supabase...","service":"business-scraper","timestamp":"2026-07-13 23:57:48"}
+{"level":"info","message":"  [SIMPAN] Berhasil menambang bisnis: \"Flaurent Salon Sagan (Khusus Wanita)\" | WA: 087731391779 | Web: Belum Punya","service":"business-scraper","timestamp":"2026-07-13 23:57:48"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-13 23:57:48"}
+{"level":"info","message":"[WORKER] Memproses item ke-4/32...","service":"business-scraper","timestamp":"2026-07-13 23:57:48"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-4...","service":"business-scraper","timestamp":"2026-07-13 23:57:48"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-4...","service":"business-scraper","timestamp":"2026-07-13 23:57:48"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-13 23:57:48"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"D'MOZE Salon Jogja (Available Ladies Room)\"","service":"business-scraper","timestamp":"2026-07-13 23:57:51"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"Jl. HOS Cokroaminoto, Tegalrejo, Kec. Tegalrejo, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55241\"","service":"business-scraper","timestamp":"2026-07-13 23:57:51"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/D'MOZE+Salon+Jogja+(Available+Ladies+Room)/@-7.8302216,110.291691,13z/data=!4m11!1m3!2m2!1ssalon+di+Yogyakarta!6e1!3m6!1s0x2e7a59e54630253f:0xb8beb2fe59699f10!8m2!3d-7.7891646!4d110.3540598!15sChNzYWxvbiBkaSBZb2d5YWthcnRhWhUiE3NhbG9uIGRpIHlvZ3lha2FydGGSAQxiZWF1dHlfc2Fsb26aAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnRHVkZaVlJtRmFWWFJXVmtWbk5HTlhkRlJPTUhCSlpXdEdWVkl4UlJBQuABAPoBBQiKAhA1!16s%2Fg%2F11yp7ngc0y?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-13 23:57:51"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"D'MOZE Salon Jogja (Available Ladies Room)\"...","service":"business-scraper","timestamp":"2026-07-13 23:57:51"}
+{"level":"info","message":"  [DEBUG-DB] Data baru (tidak duplikat).","service":"business-scraper","timestamp":"2026-07-13 23:57:51"}
+{"level":"info","message":"  [DEBUG] Telepon terekstrak: \"08111801922\"","service":"business-scraper","timestamp":"2026-07-13 23:57:51"}
+{"level":"info","message":"  [DEBUG] Website terekstrak: \"Belum Punya\"","service":"business-scraper","timestamp":"2026-07-13 23:57:51"}
+{"level":"info","message":"  [DEBUG] Instagram terekstrak: \"\"","service":"business-scraper","timestamp":"2026-07-13 23:57:51"}
+{"level":"info","message":"  [DEBUG] Menyimpan data ke Supabase...","service":"business-scraper","timestamp":"2026-07-13 23:57:51"}
+{"level":"info","message":"  [SIMPAN] Berhasil menambang bisnis: \"D'MOZE Salon Jogja (Available Ladies Room)\" | WA: 08111801922 | Web: Belum Punya","service":"business-scraper","timestamp":"2026-07-13 23:57:51"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-13 23:57:51"}
+{"level":"info","message":"[WORKER] Memproses item ke-5/32...","service":"business-scraper","timestamp":"2026-07-13 23:57:51"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-5...","service":"business-scraper","timestamp":"2026-07-13 23:57:51"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-5...","service":"business-scraper","timestamp":"2026-07-13 23:57:52"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-13 23:57:52"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"Flaurent Salon - Kotabaru\"","service":"business-scraper","timestamp":"2026-07-13 23:57:55"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"Jl. Patimura No.7, Kotabaru, Kec. Gondokusuman, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55224\"","service":"business-scraper","timestamp":"2026-07-13 23:57:55"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/Flaurent+Salon+-+Kotabaru/@-7.8302216,110.291691,13z/data=!4m11!1m3!2m2!1ssalon+di+Yogyakarta!6e1!3m6!1s0x2e7a582e360c614d:0xb028706c6f53c6ad!8m2!3d-7.7862137!4d110.3707562!15sChNzYWxvbiBkaSBZb2d5YWthcnRhWhUiE3NhbG9uIGRpIHlvZ3lha2FydGGSAQxiZWF1dHlfc2Fsb26aASRDaGREU1VoTk1HOW5TMFZKUTBGblNVTlVhR1F6YjJoblJSQULgAQD6AQQIZhBH!16s%2Fg%2F11rvw4yzx?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-13 23:57:55"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"Flaurent Salon - Kotabaru\"...","service":"business-scraper","timestamp":"2026-07-13 23:57:55"}
+{"level":"info","message":"  [DEBUG-DB] Data baru (tidak duplikat).","service":"business-scraper","timestamp":"2026-07-13 23:57:55"}
+{"level":"info","message":"  [DEBUG] Telepon terekstrak: \"087778886691\"","service":"business-scraper","timestamp":"2026-07-13 23:57:55"}
+{"level":"info","message":"  [DEBUG] Website terekstrak: \"Belum Punya\"","service":"business-scraper","timestamp":"2026-07-13 23:57:55"}
+{"level":"info","message":"  [DEBUG] Instagram terekstrak: \"\"","service":"business-scraper","timestamp":"2026-07-13 23:57:55"}
+{"level":"info","message":"  [DEBUG] Menyimpan data ke Supabase...","service":"business-scraper","timestamp":"2026-07-13 23:57:55"}
+{"level":"info","message":"  [SIMPAN] Berhasil menambang bisnis: \"Flaurent Salon - Kotabaru\" | WA: 087778886691 | Web: Belum Punya","service":"business-scraper","timestamp":"2026-07-13 23:57:55"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-13 23:57:55"}
+{"level":"info","message":"Scraping selesai! Berhasil mengumpulkan 5 bisnis.","service":"business-scraper","timestamp":"2026-07-13 23:57:55"}
+{"level":"info","message":"Progress scraping berhasil direset ke nilai awal.","service":"business-scraper","timestamp":"2026-07-13 23:57:55"}
+{"level":"info","message":"Mesin browser ditutup. Scraper kembali nonaktif.","service":"business-scraper","timestamp":"2026-07-13 23:57:55"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-13 23:59:32"}
+{"level":"info","message":"Memulai scraper untuk: \"coffee shop\" di wilayah \"Yogyakarta\" (Target: 5 data)","service":"business-scraper","timestamp":"2026-07-13 23:59:32"}
+{"level":"info","message":"[WORKER] Meluncurkan browser Chromium...","service":"business-scraper","timestamp":"2026-07-13 23:59:32"}
+{"level":"info","message":"[WORKER] Navigasi ke URL pencarian Google Maps: https://www.google.com/maps/search/coffee%20shop%20di%20Yogyakarta","service":"business-scraper","timestamp":"2026-07-13 23:59:33"}
+{"level":"info","message":"[WORKER] Menunggu jeda halaman (3 detik)...","service":"business-scraper","timestamp":"2026-07-13 23:59:33"}
+{"level":"info","message":"[WORKER] URL Halaman saat ini: https://www.google.com/maps/search/coffee%20shop%20di%20Yogyakarta","service":"business-scraper","timestamp":"2026-07-13 23:59:36"}
+{"level":"info","message":"[WORKER] Mencari elemen hasil penambangan...","service":"business-scraper","timestamp":"2026-07-13 23:59:36"}
+{"level":"info","message":"[WORKER] Elemen link bisnis /maps/place/ berhasil ditemukan.","service":"business-scraper","timestamp":"2026-07-13 23:59:36"}
+{"level":"info","message":"[WORKER] Keberadaan panel feed pencarian: true","service":"business-scraper","timestamp":"2026-07-13 23:59:36"}
+{"level":"info","message":"[WORKER] Memulai scrolling panel hasil untuk memuat lebih banyak data...","service":"business-scraper","timestamp":"2026-07-13 23:59:36"}
+{"level":"info","message":"[WORKER] Gulir halaman ke bawah (percobaan ke-1/5)...","service":"business-scraper","timestamp":"2026-07-13 23:59:36"}
+{"level":"info","message":"[WORKER] Gulir halaman ke bawah (percobaan ke-2/5)...","service":"business-scraper","timestamp":"2026-07-13 23:59:38"}
+{"level":"info","message":"[WORKER] Gulir halaman ke bawah (percobaan ke-3/5)...","service":"business-scraper","timestamp":"2026-07-13 23:59:40"}
+{"level":"info","message":"[WORKER] Gulir halaman ke bawah (percobaan ke-4/5)...","service":"business-scraper","timestamp":"2026-07-13 23:59:42"}
+{"level":"info","message":"[WORKER] Gulir halaman ke bawah (percobaan ke-5/5)...","service":"business-scraper","timestamp":"2026-07-13 23:59:44"}
+{"level":"info","message":"[WORKER] Menemukan total 32 tempat potensial.","service":"business-scraper","timestamp":"2026-07-13 23:59:46"}
+{"level":"info","message":"[WORKER] Memproses item ke-1/32...","service":"business-scraper","timestamp":"2026-07-13 23:59:46"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-1...","service":"business-scraper","timestamp":"2026-07-13 23:59:46"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-1...","service":"business-scraper","timestamp":"2026-07-13 23:59:47"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-13 23:59:47"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"28 Coffee Taman Siswa\"","service":"business-scraper","timestamp":"2026-07-13 23:59:50"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"Jl. Taman Siswa No.134, Wirogunan, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55151\"","service":"business-scraper","timestamp":"2026-07-13 23:59:50"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/28+Coffee+Taman+Siswa/@-7.8121622,110.3405542,14z/data=!4m11!1m3!2m2!1scoffee+shop+di+Yogyakarta!6e5!3m6!1s0x2e7a57e81e754f4b:0x3eea62e9a796bffd!8m2!3d-7.8121622!4d110.3766031!15sChljb2ZmZWUgc2hvcCBkaSBZb2d5YWthcnRhWhsiGWNvZmZlZSBzaG9wIGRpIHlvZ3lha2FydGGSAQtjb2ZmZWVfc2hvcJoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VScWFGQnRaWFZCUlJBQuABAPoBBAgAEEQ!16s%2Fg%2F11lkv5lwj0?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-13 23:59:50"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"28 Coffee Taman Siswa\"...","service":"business-scraper","timestamp":"2026-07-13 23:59:50"}
+{"level":"info","message":"  [DEBUG-DB] Data baru (tidak duplikat).","service":"business-scraper","timestamp":"2026-07-13 23:59:51"}
+{"level":"info","message":"  [DEBUG] Telepon terekstrak: \"08115968288\"","service":"business-scraper","timestamp":"2026-07-13 23:59:51"}
+{"level":"info","message":"  [DEBUG] Website terekstrak: \"https://instagram.com/28coffee.id?igshid=1okmfos49ztq9\"","service":"business-scraper","timestamp":"2026-07-13 23:59:51"}
+{"level":"info","message":"  [DEBUG] Instagram terekstrak: \"28coffee.id\"","service":"business-scraper","timestamp":"2026-07-13 23:59:51"}
+{"level":"info","message":"  [DEBUG] Menyimpan data ke Supabase...","service":"business-scraper","timestamp":"2026-07-13 23:59:51"}
+{"level":"info","message":"  [SIMPAN] Berhasil menambang bisnis: \"28 Coffee Taman Siswa\" | WA: 08115968288 | Web: https://instagram.com/28coffee.id?igshid=1okmfos49ztq9","service":"business-scraper","timestamp":"2026-07-13 23:59:51"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-13 23:59:51"}
+{"level":"info","message":"[WORKER] Memproses item ke-2/32...","service":"business-scraper","timestamp":"2026-07-13 23:59:51"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-2...","service":"business-scraper","timestamp":"2026-07-13 23:59:51"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-2...","service":"business-scraper","timestamp":"2026-07-13 23:59:51"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-13 23:59:51"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"Legend Coffee\"","service":"business-scraper","timestamp":"2026-07-13 23:59:54"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"Jl. Abu Bakar Ali No.24-26, Kotabaru, Kec. Gondokusuman, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55224\"","service":"business-scraper","timestamp":"2026-07-13 23:59:54"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/Legend+Coffee/@-7.8121622,110.3405542,14z/data=!4m11!1m3!2m2!1scoffee+shop+di+Yogyakarta!6e5!3m6!1s0x2e7a582ec18d1347:0x34afc639ceaa0573!8m2!3d-7.7881602!4d110.372794!15sChljb2ZmZWUgc2hvcCBkaSBZb2d5YWthcnRhWhsiGWNvZmZlZSBzaG9wIGRpIHlvZ3lha2FydGGSAQRjYWZlmgEjQ2haRFNVaE5NRzluUzBWSlEwRm5TVVIxYm5CWFNrWlJFQUXgAQD6AQUIvgMQRQ!16s%2Fg%2F1pzrm44fv?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-13 23:59:54"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"Legend Coffee\"...","service":"business-scraper","timestamp":"2026-07-13 23:59:54"}
+{"level":"info","message":"  [DEBUG-DB] Data baru (tidak duplikat).","service":"business-scraper","timestamp":"2026-07-13 23:59:54"}
+{"level":"info","message":"  [DEBUG] Telepon terekstrak: \"087705370974\"","service":"business-scraper","timestamp":"2026-07-13 23:59:54"}
+{"level":"info","message":"  [DEBUG] Website terekstrak: \"http://www.legendcoffeejogja.com/\"","service":"business-scraper","timestamp":"2026-07-13 23:59:54"}
+{"level":"info","message":"  [DEBUG] Instagram terekstrak: \"\"","service":"business-scraper","timestamp":"2026-07-13 23:59:54"}
+{"level":"info","message":"  [DEBUG] Menyimpan data ke Supabase...","service":"business-scraper","timestamp":"2026-07-13 23:59:54"}
+{"level":"info","message":"  [SIMPAN] Berhasil menambang bisnis: \"Legend Coffee\" | WA: 087705370974 | Web: http://www.legendcoffeejogja.com/","service":"business-scraper","timestamp":"2026-07-13 23:59:54"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-13 23:59:54"}
+{"level":"info","message":"[WORKER] Memproses item ke-3/32...","service":"business-scraper","timestamp":"2026-07-13 23:59:54"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-3...","service":"business-scraper","timestamp":"2026-07-13 23:59:54"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-3...","service":"business-scraper","timestamp":"2026-07-13 23:59:55"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-13 23:59:55"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"Silol Kopi & Eatery\"","service":"business-scraper","timestamp":"2026-07-13 23:59:58"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"Jl. Suroto, Kotabaru, Kec. Gondokusuman, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55224\"","service":"business-scraper","timestamp":"2026-07-13 23:59:58"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/Silol+Kopi+%26+Eatery/@-7.8121622,110.3405542,14z/data=!4m11!1m3!2m2!1scoffee+shop+di+Yogyakarta!6e5!3m6!1s0x2e7a583270dfb36d:0x11319229b0a5bd3b!8m2!3d-7.7844832!4d110.3743765!15sChljb2ZmZWUgc2hvcCBkaSBZb2d5YWthcnRhWhsiGWNvZmZlZSBzaG9wIGRpIHlvZ3lha2FydGGSAQRjYWZlmgEjQ2haRFNVaE5NRzluUzBWSlEwRm5TVVF0YVhOWE5FSjNFQUXgAQD6AQUIhgIQPA!16s%2Fg%2F11c6tvy7gq?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-13 23:59:58"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"Silol Kopi & Eatery\"...","service":"business-scraper","timestamp":"2026-07-13 23:59:58"}
+{"level":"info","message":"  [DEBUG-DB] Data baru (tidak duplikat).","service":"business-scraper","timestamp":"2026-07-13 23:59:58"}
+{"level":"info","message":"  [DEBUG] Telepon terekstrak: \"02745012802\"","service":"business-scraper","timestamp":"2026-07-13 23:59:58"}
+{"level":"info","message":"  [DEBUG] Website terekstrak: \"Belum Punya\"","service":"business-scraper","timestamp":"2026-07-13 23:59:58"}
+{"level":"info","message":"  [DEBUG] Instagram terekstrak: \"\"","service":"business-scraper","timestamp":"2026-07-13 23:59:58"}
+{"level":"info","message":"  [DEBUG] Menyimpan data ke Supabase...","service":"business-scraper","timestamp":"2026-07-13 23:59:58"}
+{"level":"info","message":"  [SIMPAN] Berhasil menambang bisnis: \"Silol Kopi & Eatery\" | WA: 02745012802 | Web: Belum Punya","service":"business-scraper","timestamp":"2026-07-13 23:59:58"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-13 23:59:58"}
+{"level":"info","message":"[WORKER] Memproses item ke-4/32...","service":"business-scraper","timestamp":"2026-07-13 23:59:58"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-4...","service":"business-scraper","timestamp":"2026-07-13 23:59:58"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-4...","service":"business-scraper","timestamp":"2026-07-13 23:59:59"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-13 23:59:59"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"Simetri Coffee Roaster\"","service":"business-scraper","timestamp":"2026-07-14 00:00:01"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"Jl. Sabirin No.20, Kotabaru, Kec. Gondokusuman, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55224\"","service":"business-scraper","timestamp":"2026-07-14 00:00:01"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/Simetri+Coffee+Roaster/@-7.8121622,110.3405542,14z/data=!4m11!1m3!2m2!1scoffee+shop+di+Yogyakarta!6e5!3m6!1s0x2e7a58321847366b:0x2d1c974a3f408e1e!8m2!3d-7.784344!4d110.3740934!15sChljb2ZmZWUgc2hvcCBkaSBZb2d5YWthcnRhWhsiGWNvZmZlZSBzaG9wIGRpIHlvZ3lha2FydGGSAQtjb2ZmZWVfc2hvcJoBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQydEtNbVJGZUhwTVYxcExUa1ZLU2s0elpGZGFSekF5V2xVNVUxZHVZeEFC4AEA-gEECAAQIw!16s%2Fg%2F11dxnm7j9g?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-14 00:00:01"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"Simetri Coffee Roaster\"...","service":"business-scraper","timestamp":"2026-07-14 00:00:01"}
+{"level":"info","message":"  [DEBUG-DB] Data baru (tidak duplikat).","service":"business-scraper","timestamp":"2026-07-14 00:00:01"}
+{"level":"info","message":"  [DEBUG] Telepon terekstrak: \"02745026959\"","service":"business-scraper","timestamp":"2026-07-14 00:00:01"}
+{"level":"info","message":"  [DEBUG] Website terekstrak: \"https://www.instagram.com/simetricoffeejogja/\"","service":"business-scraper","timestamp":"2026-07-14 00:00:01"}
+{"level":"info","message":"  [DEBUG] Instagram terekstrak: \"simetricoffeejogja\"","service":"business-scraper","timestamp":"2026-07-14 00:00:01"}
+{"level":"info","message":"  [DEBUG] Menyimpan data ke Supabase...","service":"business-scraper","timestamp":"2026-07-14 00:00:01"}
+{"level":"info","message":"  [SIMPAN] Berhasil menambang bisnis: \"Simetri Coffee Roaster\" | WA: 02745026959 | Web: https://www.instagram.com/simetricoffeejogja/","service":"business-scraper","timestamp":"2026-07-14 00:00:02"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-14 00:00:02"}
+{"level":"info","message":"[WORKER] Memproses item ke-5/32...","service":"business-scraper","timestamp":"2026-07-14 00:00:02"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-5...","service":"business-scraper","timestamp":"2026-07-14 00:00:02"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-5...","service":"business-scraper","timestamp":"2026-07-14 00:00:02"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-14 00:00:02"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"Tekoff Coffee and Roastery\"","service":"business-scraper","timestamp":"2026-07-14 00:00:05"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"Jalan Sagan Timur GK 5 1053B, Jl. Sagan Tim. No.1054, Terban, Kec. Gondokusuman, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55223\"","service":"business-scraper","timestamp":"2026-07-14 00:00:05"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/Tekoff+Coffee+and+Roastery/@-7.7800274,110.3427096,14z/data=!4m11!1m3!2m2!1scoffee+shop+di+Yogyakarta!6e5!3m6!1s0x2e7a59cb5606d64b:0x274c540e0d27b5a0!8m2!3d-7.7800274!4d110.3787585!15sChljb2ZmZWUgc2hvcCBkaSBZb2d5YWthcnRhWhsiGWNvZmZlZSBzaG9wIGRpIHlvZ3lha2FydGGSAQtjb2ZmZWVfc2hvcJoBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQyczFjR014T1hSV2JuQktUVWRPTWxGWGVGbE9WbFpEVGxoa2JWcFZSUkFC4AEA-gEFCP4BEEk!16s%2Fg%2F11ddxzzyw0?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-14 00:00:05"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"Tekoff Coffee and Roastery\"...","service":"business-scraper","timestamp":"2026-07-14 00:00:05"}
+{"level":"info","message":"  [DEBUG-DB] Data baru (tidak duplikat).","service":"business-scraper","timestamp":"2026-07-14 00:00:05"}
+{"level":"info","message":"  [DEBUG] Telepon terekstrak: \"08175424291\"","service":"business-scraper","timestamp":"2026-07-14 00:00:05"}
+{"level":"info","message":"  [DEBUG] Website terekstrak: \"https://www.instagram.com/tekoffyk/\"","service":"business-scraper","timestamp":"2026-07-14 00:00:05"}
+{"level":"info","message":"  [DEBUG] Instagram terekstrak: \"tekoffyk\"","service":"business-scraper","timestamp":"2026-07-14 00:00:05"}
+{"level":"info","message":"  [DEBUG] Menyimpan data ke Supabase...","service":"business-scraper","timestamp":"2026-07-14 00:00:05"}
+{"level":"info","message":"  [SIMPAN] Berhasil menambang bisnis: \"Tekoff Coffee and Roastery\" | WA: 08175424291 | Web: https://www.instagram.com/tekoffyk/","service":"business-scraper","timestamp":"2026-07-14 00:00:05"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-14 00:00:06"}
+{"level":"info","message":"Scraping selesai! Berhasil mengumpulkan 5 bisnis.","service":"business-scraper","timestamp":"2026-07-14 00:00:06"}
+{"level":"info","message":"Progress scraping berhasil direset ke nilai awal.","service":"business-scraper","timestamp":"2026-07-14 00:00:06"}
+{"level":"info","message":"Mesin browser ditutup. Scraper kembali nonaktif.","service":"business-scraper","timestamp":"2026-07-14 00:00:06"}
+{"level":"info","message":"Express server running on http://localhost:5001","service":"business-scraper","timestamp":"2026-07-14 00:06:38"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-14 00:07:32"}
+{"level":"info","message":"Memulai scraper untuk: \"kebab\" di wilayah \"Yogyakarta\" (Target: 5 data)","service":"business-scraper","timestamp":"2026-07-14 00:07:32"}
+{"level":"info","message":"[WORKER] Meluncurkan browser Chromium...","service":"business-scraper","timestamp":"2026-07-14 00:07:32"}
+{"level":"info","message":"[WORKER] Navigasi ke URL pencarian Google Maps: https://www.google.com/maps/search/kebab%20di%20Yogyakarta","service":"business-scraper","timestamp":"2026-07-14 00:07:33"}
+{"level":"info","message":"[WORKER] Menunggu jeda halaman (3 detik)...","service":"business-scraper","timestamp":"2026-07-14 00:07:34"}
+{"level":"info","message":"[WORKER] URL Halaman saat ini: https://www.google.com/maps/search/kebab%20di%20Yogyakarta","service":"business-scraper","timestamp":"2026-07-14 00:07:37"}
+{"level":"info","message":"[WORKER] Mencari elemen hasil penambangan...","service":"business-scraper","timestamp":"2026-07-14 00:07:37"}
+{"level":"info","message":"[WORKER] Elemen link bisnis /maps/place/ berhasil ditemukan.","service":"business-scraper","timestamp":"2026-07-14 00:07:37"}
+{"level":"info","message":"[WORKER] Keberadaan panel feed pencarian: true","service":"business-scraper","timestamp":"2026-07-14 00:07:37"}
+{"level":"info","message":"[WORKER] Memulai scrolling panel hasil untuk memuat lebih banyak data...","service":"business-scraper","timestamp":"2026-07-14 00:07:37"}
+{"level":"info","message":"[WORKER] Gulir halaman ke bawah (percobaan ke-1/5)...","service":"business-scraper","timestamp":"2026-07-14 00:07:37"}
+{"level":"info","message":"[WORKER] Gulir halaman ke bawah (percobaan ke-2/5)...","service":"business-scraper","timestamp":"2026-07-14 00:07:39"}
+{"level":"info","message":"[WORKER] Gulir halaman ke bawah (percobaan ke-3/5)...","service":"business-scraper","timestamp":"2026-07-14 00:07:41"}
+{"level":"info","message":"[WORKER] Gulir halaman ke bawah (percobaan ke-4/5)...","service":"business-scraper","timestamp":"2026-07-14 00:07:43"}
+{"level":"info","message":"[WORKER] Gulir halaman ke bawah (percobaan ke-5/5)...","service":"business-scraper","timestamp":"2026-07-14 00:07:45"}
+{"level":"info","message":"[WORKER] Menemukan total 32 tempat potensial.","service":"business-scraper","timestamp":"2026-07-14 00:07:47"}
+{"level":"info","message":"[WORKER] Memproses item ke-1/32...","service":"business-scraper","timestamp":"2026-07-14 00:07:47"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-1...","service":"business-scraper","timestamp":"2026-07-14 00:07:47"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-1...","service":"business-scraper","timestamp":"2026-07-14 00:07:47"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-14 00:07:47"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"Bosstown Kebab Pelopor Kebab Prasmanan By Black Kebab\"","service":"business-scraper","timestamp":"2026-07-14 00:07:50"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"Jl. Suryowijayan No.81, Gedongkiwo, Kec. Mantrijeron, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55142\"","service":"business-scraper","timestamp":"2026-07-14 00:07:50"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/Bosstown+Kebab+Pelopor+Kebab+Prasmanan+By+Black+Kebab/@-7.8119276,110.2839136,13z/data=!4m11!1m3!2m2!1skebab+di+Yogyakarta!6e5!3m6!1s0x2e7a57935f475519:0x268159bd28fc307e!8m2!3d-7.8119276!4d110.3560114!15sChNrZWJhYiBkaSBZb2d5YWthcnRhWhUiE2tlYmFiIGRpIHlvZ3lha2FydGGSAQprZWJhYl9zaG9w4AEA!16s%2Fg%2F11f_d8028x?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-14 00:07:50"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"Bosstown Kebab Pelopor Kebab Prasmanan By Black Kebab\"...","service":"business-scraper","timestamp":"2026-07-14 00:07:50"}
+{"level":"info","message":"  [DEBUG-DB] Data baru (tidak duplikat).","service":"business-scraper","timestamp":"2026-07-14 00:07:51"}
+{"level":"info","message":"  [DEBUG] Telepon terekstrak: \"087890000957\"","service":"business-scraper","timestamp":"2026-07-14 00:07:51"}
+{"level":"info","message":"  [DEBUG] Website terekstrak: \"https://blackkebab.com/\"","service":"business-scraper","timestamp":"2026-07-14 00:07:51"}
+{"level":"info","message":"  [DEBUG] Instagram terekstrak: \"\"","service":"business-scraper","timestamp":"2026-07-14 00:07:51"}
+{"level":"info","message":"  [DEBUG] Menyimpan data ke Supabase...","service":"business-scraper","timestamp":"2026-07-14 00:07:51"}
+{"level":"info","message":"  [SIMPAN] Berhasil menambang bisnis: \"Bosstown Kebab Pelopor Kebab Prasmanan By Black Kebab\" | WA: 087890000957 | Web: https://blackkebab.com/","service":"business-scraper","timestamp":"2026-07-14 00:07:51"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-14 00:07:51"}
+{"level":"info","message":"[WORKER] Memproses item ke-2/32...","service":"business-scraper","timestamp":"2026-07-14 00:07:51"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-2...","service":"business-scraper","timestamp":"2026-07-14 00:07:51"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-2...","service":"business-scraper","timestamp":"2026-07-14 00:07:51"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-14 00:07:51"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"Kebab N Me - Krapyak\"","service":"business-scraper","timestamp":"2026-07-14 00:07:54"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"Jl. DI Panjaitan No.103, Mantrijeron, Kec. Mantrijeron, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55141\"","service":"business-scraper","timestamp":"2026-07-14 00:07:54"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/Kebab+N+Me+-+Krapyak/@-7.8119276,110.2839136,13z/data=!4m11!1m3!2m2!1skebab+di+Yogyakarta!6e5!3m6!1s0x2e7a570020dce9d9:0x4858675afb7a889!8m2!3d-7.822049!4d110.3616246!15sChNrZWJhYiBkaSBZb2d5YWthcnRhWhUiE2tlYmFiIGRpIHlvZ3lha2FydGGSAQprZWJhYl9zaG9w4AEA!16s%2Fg%2F11mltwsksn?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-14 00:07:54"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"Kebab N Me - Krapyak\"...","service":"business-scraper","timestamp":"2026-07-14 00:07:54"}
+{"level":"info","message":"  [DEBUG-DB] Data baru (tidak duplikat).","service":"business-scraper","timestamp":"2026-07-14 00:07:54"}
+{"level":"info","message":"  [DEBUG] Telepon terekstrak: \"085943213930\"","service":"business-scraper","timestamp":"2026-07-14 00:07:54"}
+{"level":"info","message":"  [DEBUG] Website terekstrak: \"Belum Punya\"","service":"business-scraper","timestamp":"2026-07-14 00:07:54"}
+{"level":"info","message":"  [DEBUG] Instagram terekstrak: \"\"","service":"business-scraper","timestamp":"2026-07-14 00:07:54"}
+{"level":"info","message":"  [DEBUG] Menyimpan data ke Supabase...","service":"business-scraper","timestamp":"2026-07-14 00:07:54"}
+{"level":"info","message":"  [SIMPAN] Berhasil menambang bisnis: \"Kebab N Me - Krapyak\" | WA: 085943213930 | Web: Belum Punya","service":"business-scraper","timestamp":"2026-07-14 00:07:55"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-14 00:07:55"}
+{"level":"info","message":"[WORKER] Memproses item ke-3/32...","service":"business-scraper","timestamp":"2026-07-14 00:07:55"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-3...","service":"business-scraper","timestamp":"2026-07-14 00:07:55"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-3...","service":"business-scraper","timestamp":"2026-07-14 00:07:55"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-14 00:07:55"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"Kebab Jogja\"","service":"business-scraper","timestamp":"2026-07-14 00:07:58"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"Jl. Menukan No.2, Brontokusuman, Kec. Mergangsan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55153\"","service":"business-scraper","timestamp":"2026-07-14 00:07:58"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/Kebab+Jogja/@-7.8119276,110.2839136,13z/data=!4m11!1m3!2m2!1skebab+di+Yogyakarta!6e5!3m6!1s0x2e7a570027d52141:0x4c855842591cb305!8m2!3d-7.8241047!4d110.3729767!15sChNrZWJhYiBkaSBZb2d5YWthcnRhWhUiE2tlYmFiIGRpIHlvZ3lha2FydGGSAQprZWJhYl9zaG9w4AEA!16s%2Fg%2F11fn5sqfx7?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-14 00:07:58"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"Kebab Jogja\"...","service":"business-scraper","timestamp":"2026-07-14 00:07:58"}
+{"level":"info","message":"  [DEBUG-DB] Data baru (tidak duplikat).","service":"business-scraper","timestamp":"2026-07-14 00:07:58"}
+{"level":"info","message":"  [DEBUG] Telepon terekstrak: \"081225107034\"","service":"business-scraper","timestamp":"2026-07-14 00:07:58"}
+{"level":"info","message":"  [DEBUG] Website terekstrak: \"Belum Punya\"","service":"business-scraper","timestamp":"2026-07-14 00:07:58"}
+{"level":"info","message":"  [DEBUG] Instagram terekstrak: \"\"","service":"business-scraper","timestamp":"2026-07-14 00:07:58"}
+{"level":"info","message":"  [DEBUG] Menyimpan data ke Supabase...","service":"business-scraper","timestamp":"2026-07-14 00:07:58"}
+{"level":"info","message":"  [SIMPAN] Berhasil menambang bisnis: \"Kebab Jogja\" | WA: 081225107034 | Web: Belum Punya","service":"business-scraper","timestamp":"2026-07-14 00:07:58"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-14 00:07:58"}
+{"level":"info","message":"[WORKER] Memproses item ke-4/32...","service":"business-scraper","timestamp":"2026-07-14 00:07:58"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-4...","service":"business-scraper","timestamp":"2026-07-14 00:07:58"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-4...","service":"business-scraper","timestamp":"2026-07-14 00:07:59"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-14 00:07:59"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"Kebab N Me - Sapen\"","service":"business-scraper","timestamp":"2026-07-14 00:08:01"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"Jl. Bimo Kurdo, Sapen, Papringan, Kec. Depok, Kota Yogyakarta, Daerah Istimewa Yogyakarta 53192\"","service":"business-scraper","timestamp":"2026-07-14 00:08:01"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/Kebab+N+Me+-+Sapen/@-7.7863044,110.3207885,13z/data=!4m11!1m3!2m2!1skebab+di+Yogyakarta!6e5!3m6!1s0x2e7a596dcfcc3231:0xffada9ffb0782a36!8m2!3d-7.7863044!4d110.3928863!15sChNrZWJhYiBkaSBZb2d5YWthcnRhWhUiE2tlYmFiIGRpIHlvZ3lha2FydGGSAQprZWJhYl9zaG9w4AEA!16s%2Fg%2F11lp2www6s?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-14 00:08:01"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"Kebab N Me - Sapen\"...","service":"business-scraper","timestamp":"2026-07-14 00:08:01"}
+{"level":"info","message":"  [DEBUG-DB] Data baru (tidak duplikat).","service":"business-scraper","timestamp":"2026-07-14 00:08:02"}
+{"level":"info","message":"  [DEBUG] Telepon terekstrak: \"089525166160\"","service":"business-scraper","timestamp":"2026-07-14 00:08:02"}
+{"level":"info","message":"  [DEBUG] Website terekstrak: \"http://linktr.ee/kebabnme\"","service":"business-scraper","timestamp":"2026-07-14 00:08:02"}
+{"level":"info","message":"  [DEBUG] Instagram terekstrak: \"\"","service":"business-scraper","timestamp":"2026-07-14 00:08:02"}
+{"level":"info","message":"  [DEBUG] Menyimpan data ke Supabase...","service":"business-scraper","timestamp":"2026-07-14 00:08:02"}
+{"level":"info","message":"  [SIMPAN] Berhasil menambang bisnis: \"Kebab N Me - Sapen\" | WA: 089525166160 | Web: http://linktr.ee/kebabnme","service":"business-scraper","timestamp":"2026-07-14 00:08:02"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-14 00:08:02"}
+{"level":"info","message":"[WORKER] Memproses item ke-5/32...","service":"business-scraper","timestamp":"2026-07-14 00:08:02"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-5...","service":"business-scraper","timestamp":"2026-07-14 00:08:02"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-5...","service":"business-scraper","timestamp":"2026-07-14 00:08:02"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-14 00:08:03"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"H Kebab\"","service":"business-scraper","timestamp":"2026-07-14 00:08:05"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"Jl. Affandi, Santren, Caturtunggal, Kec. Depok, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55281\"","service":"business-scraper","timestamp":"2026-07-14 00:08:05"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/H+Kebab/@-7.7863044,110.3207885,13z/data=!4m11!1m3!2m2!1skebab+di+Yogyakarta!6e5!3m6!1s0x2e7a5960b497bb41:0xcdc182526a706839!8m2!3d-7.7697239!4d110.3904794!15sChNrZWJhYiBkaSBZb2d5YWthcnRhWhUiE2tlYmFiIGRpIHlvZ3lha2FydGGSARJ0dXJraXNoX3Jlc3RhdXJhbnTgAQA!16s%2Fg%2F11vx3z911g?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-14 00:08:05"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"H Kebab\"...","service":"business-scraper","timestamp":"2026-07-14 00:08:05"}
+{"level":"info","message":"  [DEBUG-DB] Data baru (tidak duplikat).","service":"business-scraper","timestamp":"2026-07-14 00:08:05"}
+{"level":"info","message":"  [DEBUG] Telepon terekstrak: \"087775568505\"","service":"business-scraper","timestamp":"2026-07-14 00:08:05"}
+{"level":"info","message":"  [DEBUG] Website terekstrak: \"https://instagram.com/hkebab.id\"","service":"business-scraper","timestamp":"2026-07-14 00:08:05"}
+{"level":"info","message":"  [DEBUG] Instagram terekstrak: \"hkebab.id\"","service":"business-scraper","timestamp":"2026-07-14 00:08:05"}
+{"level":"info","message":"  [DEBUG] Menyimpan data ke Supabase...","service":"business-scraper","timestamp":"2026-07-14 00:08:05"}
+{"level":"info","message":"  [SIMPAN] Berhasil menambang bisnis: \"H Kebab\" | WA: 087775568505 | Web: https://instagram.com/hkebab.id","service":"business-scraper","timestamp":"2026-07-14 00:08:06"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-14 00:08:06"}
+{"level":"info","message":"Scraping selesai! Berhasil mengumpulkan 5 bisnis.","service":"business-scraper","timestamp":"2026-07-14 00:08:06"}
+{"level":"info","message":"Progress scraping berhasil direset ke nilai awal.","service":"business-scraper","timestamp":"2026-07-14 00:08:06"}
+{"level":"info","message":"Mesin browser ditutup. Scraper kembali nonaktif.","service":"business-scraper","timestamp":"2026-07-14 00:08:06"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-14 00:09:39"}
+{"level":"info","message":"Memulai scraper untuk: \"pempek\" di wilayah \"palembang\" (Target: 5 data)","service":"business-scraper","timestamp":"2026-07-14 00:09:39"}
+{"level":"info","message":"[WORKER] Meluncurkan browser Chromium...","service":"business-scraper","timestamp":"2026-07-14 00:09:39"}
+{"level":"info","message":"[WORKER] Navigasi ke URL pencarian Google Maps: https://www.google.com/maps/search/pempek%20di%20palembang","service":"business-scraper","timestamp":"2026-07-14 00:09:39"}
+{"level":"info","message":"[WORKER] Menunggu jeda halaman (3 detik)...","service":"business-scraper","timestamp":"2026-07-14 00:09:39"}
+{"level":"info","message":"[WORKER] URL Halaman saat ini: https://www.google.com/maps/search/pempek%20di%20palembang","service":"business-scraper","timestamp":"2026-07-14 00:09:42"}
+{"level":"info","message":"[WORKER] Mencari elemen hasil penambangan...","service":"business-scraper","timestamp":"2026-07-14 00:09:42"}
+{"level":"info","message":"[WORKER] Elemen link bisnis /maps/place/ berhasil ditemukan.","service":"business-scraper","timestamp":"2026-07-14 00:09:42"}
+{"level":"info","message":"[WORKER] Keberadaan panel feed pencarian: true","service":"business-scraper","timestamp":"2026-07-14 00:09:42"}
+{"level":"info","message":"[WORKER] Memulai scrolling panel hasil untuk memuat lebih banyak data...","service":"business-scraper","timestamp":"2026-07-14 00:09:42"}
+{"level":"info","message":"[WORKER] Gulir halaman ke bawah (percobaan ke-1/5)...","service":"business-scraper","timestamp":"2026-07-14 00:09:42"}
+{"level":"info","message":"[WORKER] Gulir halaman ke bawah (percobaan ke-2/5)...","service":"business-scraper","timestamp":"2026-07-14 00:09:44"}
+{"level":"info","message":"[WORKER] Gulir halaman ke bawah (percobaan ke-3/5)...","service":"business-scraper","timestamp":"2026-07-14 00:09:46"}
+{"level":"info","message":"[WORKER] Gulir halaman ke bawah (percobaan ke-4/5)...","service":"business-scraper","timestamp":"2026-07-14 00:09:48"}
+{"level":"info","message":"[WORKER] Gulir halaman ke bawah (percobaan ke-5/5)...","service":"business-scraper","timestamp":"2026-07-14 00:09:50"}
+{"level":"info","message":"[WORKER] Menemukan total 32 tempat potensial.","service":"business-scraper","timestamp":"2026-07-14 00:09:52"}
+{"level":"info","message":"[WORKER] Memproses item ke-1/32...","service":"business-scraper","timestamp":"2026-07-14 00:09:52"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-1...","service":"business-scraper","timestamp":"2026-07-14 00:09:52"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-1...","service":"business-scraper","timestamp":"2026-07-14 00:09:53"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-14 00:09:53"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"Pempek Lala 26 Ilir\"","service":"business-scraper","timestamp":"2026-07-14 00:09:56"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"Jl. Mujahidin No.23, Talang Semut, Kec. Bukit Kecil, Kota Palembang, Sumatera Selatan 30113\"","service":"business-scraper","timestamp":"2026-07-14 00:09:56"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/Pempek+Lala+26+Ilir/@-2.9910247,104.7189566,14z/data=!4m11!1m3!2m2!1spempek+di+palembang!6e5!3m6!1s0x2e3b760111f6da2d:0xabec104431443d59!8m2!3d-2.9910247!4d104.7550055!15sChNwZW1wZWsgZGkgcGFsZW1iYW5nWhUiE3BlbXBlayBkaSBwYWxlbWJhbmeSARFwZW1wZWtfcmVzdGF1cmFudOABAA!16s%2Fg%2F11f32wlzc6?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-14 00:09:56"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"Pempek Lala 26 Ilir\"...","service":"business-scraper","timestamp":"2026-07-14 00:09:56"}
+{"level":"info","message":"  [DEBUG-DB] Data baru (tidak duplikat).","service":"business-scraper","timestamp":"2026-07-14 00:09:56"}
+{"level":"info","message":"  [DEBUG] Telepon terekstrak: \"082278772781\"","service":"business-scraper","timestamp":"2026-07-14 00:09:56"}
+{"level":"info","message":"  [DEBUG] Website terekstrak: \"Belum Punya\"","service":"business-scraper","timestamp":"2026-07-14 00:09:56"}
+{"level":"info","message":"  [DEBUG] Instagram terekstrak: \"\"","service":"business-scraper","timestamp":"2026-07-14 00:09:56"}
+{"level":"info","message":"  [DEBUG] Menyimpan data ke Supabase...","service":"business-scraper","timestamp":"2026-07-14 00:09:56"}
+{"level":"info","message":"  [SIMPAN] Berhasil menambang bisnis: \"Pempek Lala 26 Ilir\" | WA: 082278772781 | Web: Belum Punya","service":"business-scraper","timestamp":"2026-07-14 00:09:56"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-14 00:09:56"}
+{"level":"info","message":"[WORKER] Memproses item ke-2/32...","service":"business-scraper","timestamp":"2026-07-14 00:09:56"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-2...","service":"business-scraper","timestamp":"2026-07-14 00:09:56"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-2...","service":"business-scraper","timestamp":"2026-07-14 00:09:57"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-14 00:09:57"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"Pempek Candy\"","service":"business-scraper","timestamp":"2026-07-14 00:10:00"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"Jl. Jend. Sudirman No.149/8, Sungai Pangeran, Kec. Ilir Tim. I, Kota Palembang, Sumatera Selatan 30126\"","service":"business-scraper","timestamp":"2026-07-14 00:10:00"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/Pempek+Candy/@-2.9910247,104.7189566,14z/data=!4m11!1m3!2m2!1spempek+di+palembang!6e5!3m6!1s0x2e3b76757a5b7ae3:0xd038ad907c71fb81!8m2!3d-2.9744125!4d104.7526988!15sChNwZW1wZWsgZGkgcGFsZW1iYW5nWhUiE3BlbXBlayBkaSBwYWxlbWJhbmeSARFwZW1wZWtfcmVzdGF1cmFudOABAA!16s%2Fg%2F1hm3mcp_j?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-14 00:10:00"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"Pempek Candy\"...","service":"business-scraper","timestamp":"2026-07-14 00:10:00"}
+{"level":"info","message":"  [DEBUG-DB] Data baru (tidak duplikat).","service":"business-scraper","timestamp":"2026-07-14 00:10:00"}
+{"level":"info","message":"  [DEBUG] Telepon terekstrak: \"0711363222\"","service":"business-scraper","timestamp":"2026-07-14 00:10:00"}
+{"level":"info","message":"  [DEBUG] Website terekstrak: \"Belum Punya\"","service":"business-scraper","timestamp":"2026-07-14 00:10:00"}
+{"level":"info","message":"  [DEBUG] Instagram terekstrak: \"\"","service":"business-scraper","timestamp":"2026-07-14 00:10:00"}
+{"level":"info","message":"  [DEBUG] Menyimpan data ke Supabase...","service":"business-scraper","timestamp":"2026-07-14 00:10:00"}
+{"level":"info","message":"  [SIMPAN] Berhasil menambang bisnis: \"Pempek Candy\" | WA: 0711363222 | Web: Belum Punya","service":"business-scraper","timestamp":"2026-07-14 00:10:00"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-14 00:10:00"}
+{"level":"info","message":"[WORKER] Memproses item ke-3/32...","service":"business-scraper","timestamp":"2026-07-14 00:10:00"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-3...","service":"business-scraper","timestamp":"2026-07-14 00:10:00"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-3...","service":"business-scraper","timestamp":"2026-07-14 00:10:01"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-14 00:10:01"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"PEMPEK NONY 168 Sudirman\"","service":"business-scraper","timestamp":"2026-07-14 00:10:03"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"Jl. Jend. Sudirman No.952, 20 Ilir D. III, Kec. Ilir Tim. I, Kota Palembang, Sumatera Selatan 30129\"","service":"business-scraper","timestamp":"2026-07-14 00:10:03"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/PEMPEK+NONY+168+Sudirman/@-2.9910247,104.7189566,14z/data=!4m11!1m3!2m2!1spempek+di+palembang!6e5!3m6!1s0x2e3b75d745628fb5:0x6ca90d2f7e7cf34b!8m2!3d-2.9660489!4d104.7470308!15sChNwZW1wZWsgZGkgcGFsZW1iYW5nWhUiE3BlbXBlayBkaSBwYWxlbWJhbmeSARFwZW1wZWtfcmVzdGF1cmFudOABAA!16s%2Fg%2F11bxfy0yh9?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-14 00:10:03"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"PEMPEK NONY 168 Sudirman\"...","service":"business-scraper","timestamp":"2026-07-14 00:10:03"}
+{"level":"info","message":"  [DEBUG-DB] Data baru (tidak duplikat).","service":"business-scraper","timestamp":"2026-07-14 00:10:04"}
+{"level":"info","message":"  [DEBUG] Telepon terekstrak: \"081258885650\"","service":"business-scraper","timestamp":"2026-07-14 00:10:04"}
+{"level":"info","message":"  [DEBUG] Website terekstrak: \"https://www.pempeknony168.net/\"","service":"business-scraper","timestamp":"2026-07-14 00:10:04"}
+{"level":"info","message":"  [DEBUG] Instagram terekstrak: \"\"","service":"business-scraper","timestamp":"2026-07-14 00:10:04"}
+{"level":"info","message":"  [DEBUG] Menyimpan data ke Supabase...","service":"business-scraper","timestamp":"2026-07-14 00:10:04"}
+{"level":"info","message":"  [SIMPAN] Berhasil menambang bisnis: \"PEMPEK NONY 168 Sudirman\" | WA: 081258885650 | Web: https://www.pempeknony168.net/","service":"business-scraper","timestamp":"2026-07-14 00:10:04"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-14 00:10:04"}
+{"level":"info","message":"[WORKER] Memproses item ke-4/32...","service":"business-scraper","timestamp":"2026-07-14 00:10:04"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-4...","service":"business-scraper","timestamp":"2026-07-14 00:10:04"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-4...","service":"business-scraper","timestamp":"2026-07-14 00:10:04"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-14 00:10:05"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"Sentral Kampung Pempek Palembang\"","service":"business-scraper","timestamp":"2026-07-14 00:10:07"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"2Q53+GWH, Jl. Beringin Janggut, Talang Semut, Kec. Bukit Kecil, Kota Palembang, Sumatera Selatan 30135\"","service":"business-scraper","timestamp":"2026-07-14 00:10:07"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/Sentral+Kampung+Pempek+Palembang/@-2.9910247,104.7189566,14z/data=!4m11!1m3!2m2!1spempek+di+palembang!6e5!3m6!1s0x2e3b7600d65d56fb:0xce461af9466676c6!8m2!3d-2.9911786!4d104.7548624!15sChNwZW1wZWsgZGkgcGFsZW1iYW5nWhUiE3BlbXBlayBkaSBwYWxlbWJhbmeSARVpbmRvbmVzaWFuX3Jlc3RhdXJhbnTgAQA!16s%2Fg%2F11ggls0xsy?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-14 00:10:07"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"Sentral Kampung Pempek Palembang\"...","service":"business-scraper","timestamp":"2026-07-14 00:10:07"}
+{"level":"info","message":"  [DEBUG-DB] Data baru (tidak duplikat).","service":"business-scraper","timestamp":"2026-07-14 00:10:08"}
+{"level":"info","message":"  [DEBUG] Telepon terekstrak: \"\"","service":"business-scraper","timestamp":"2026-07-14 00:10:08"}
+{"level":"info","message":"  [DEBUG] Website terekstrak: \"Belum Punya\"","service":"business-scraper","timestamp":"2026-07-14 00:10:08"}
+{"level":"info","message":"  [DEBUG] Instagram terekstrak: \"\"","service":"business-scraper","timestamp":"2026-07-14 00:10:08"}
+{"level":"info","message":"  [DEBUG] Menyimpan data ke Supabase...","service":"business-scraper","timestamp":"2026-07-14 00:10:08"}
+{"level":"info","message":"  [SIMPAN] Berhasil menambang bisnis: \"Sentral Kampung Pempek Palembang\" | WA: - | Web: Belum Punya","service":"business-scraper","timestamp":"2026-07-14 00:10:08"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-14 00:10:08"}
+{"level":"info","message":"[WORKER] Memproses item ke-5/32...","service":"business-scraper","timestamp":"2026-07-14 00:10:08"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-5...","service":"business-scraper","timestamp":"2026-07-14 00:10:08"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-5...","service":"business-scraper","timestamp":"2026-07-14 00:10:08"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-14 00:10:08"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"Pempek Ek Dempo 103\"","service":"business-scraper","timestamp":"2026-07-14 00:10:11"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"Jalan Lingkaran No.60-357E, 15 Ilir, Ilir Timur I, Palembang City, South Sumatra 30124\"","service":"business-scraper","timestamp":"2026-07-14 00:10:11"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/Pempek+Ek+Dempo+103/@-2.9910247,104.7189566,14z/data=!4m11!1m3!2m2!1spempek+di+palembang!6e5!3m6!1s0x2e3b760dfb5d25cd:0xd79cf6c487b68da7!8m2!3d-2.9807452!4d104.762984!15sChNwZW1wZWsgZGkgcGFsZW1iYW5nWhUiE3BlbXBlayBkaSBwYWxlbWJhbmeSARFwZW1wZWtfcmVzdGF1cmFudOABAA!16s%2Fg%2F1hm3ylk0t?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-14 00:10:11"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"Pempek Ek Dempo 103\"...","service":"business-scraper","timestamp":"2026-07-14 00:10:11"}
+{"level":"info","message":"  [DEBUG-DB] Data baru (tidak duplikat).","service":"business-scraper","timestamp":"2026-07-14 00:10:11"}
+{"level":"info","message":"  [DEBUG] Telepon terekstrak: \"0711313121\"","service":"business-scraper","timestamp":"2026-07-14 00:10:11"}
+{"level":"info","message":"  [DEBUG] Website terekstrak: \"http://www.tokopedia.com/pempekdempo\"","service":"business-scraper","timestamp":"2026-07-14 00:10:11"}
+{"level":"info","message":"  [DEBUG] Instagram terekstrak: \"\"","service":"business-scraper","timestamp":"2026-07-14 00:10:11"}
+{"level":"info","message":"  [DEBUG] Menyimpan data ke Supabase...","service":"business-scraper","timestamp":"2026-07-14 00:10:11"}
+{"level":"info","message":"  [SIMPAN] Berhasil menambang bisnis: \"Pempek Ek Dempo 103\" | WA: 0711313121 | Web: http://www.tokopedia.com/pempekdempo","service":"business-scraper","timestamp":"2026-07-14 00:10:12"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-14 00:10:12"}
+{"level":"info","message":"Scraping selesai! Berhasil mengumpulkan 5 bisnis.","service":"business-scraper","timestamp":"2026-07-14 00:10:12"}
+{"level":"info","message":"Progress scraping berhasil direset ke nilai awal.","service":"business-scraper","timestamp":"2026-07-14 00:10:12"}
+{"level":"info","message":"Mesin browser ditutup. Scraper kembali nonaktif.","service":"business-scraper","timestamp":"2026-07-14 00:10:12"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-14 00:11:12"}
+{"level":"info","message":"Memulai scraper untuk: \"pempek\" di wilayah \"palembang\" (Target: 5 data)","service":"business-scraper","timestamp":"2026-07-14 00:11:12"}
+{"level":"info","message":"[WORKER] Meluncurkan browser Chromium...","service":"business-scraper","timestamp":"2026-07-14 00:11:12"}
+{"level":"info","message":"[WORKER] Navigasi ke URL pencarian Google Maps: https://www.google.com/maps/search/pempek%20di%20palembang","service":"business-scraper","timestamp":"2026-07-14 00:11:13"}
+{"level":"info","message":"[WORKER] Menunggu jeda halaman (3 detik)...","service":"business-scraper","timestamp":"2026-07-14 00:11:13"}
+{"level":"info","message":"[WORKER] URL Halaman saat ini: https://www.google.com/maps/search/pempek%20di%20palembang","service":"business-scraper","timestamp":"2026-07-14 00:11:16"}
+{"level":"info","message":"[WORKER] Mencari elemen hasil penambangan...","service":"business-scraper","timestamp":"2026-07-14 00:11:16"}
+{"level":"info","message":"[WORKER] Elemen link bisnis /maps/place/ berhasil ditemukan.","service":"business-scraper","timestamp":"2026-07-14 00:11:16"}
+{"level":"info","message":"[WORKER] Keberadaan panel feed pencarian: true","service":"business-scraper","timestamp":"2026-07-14 00:11:16"}
+{"level":"info","message":"[WORKER] Memulai scrolling panel hasil untuk memuat lebih banyak data...","service":"business-scraper","timestamp":"2026-07-14 00:11:16"}
+{"level":"info","message":"[WORKER] Gulir halaman ke bawah (percobaan ke-1/5)...","service":"business-scraper","timestamp":"2026-07-14 00:11:16"}
+{"level":"info","message":"[WORKER] Gulir halaman ke bawah (percobaan ke-2/5)...","service":"business-scraper","timestamp":"2026-07-14 00:11:18"}
+{"level":"info","message":"[WORKER] Gulir halaman ke bawah (percobaan ke-3/5)...","service":"business-scraper","timestamp":"2026-07-14 00:11:20"}
+{"level":"info","message":"[WORKER] Gulir halaman ke bawah (percobaan ke-4/5)...","service":"business-scraper","timestamp":"2026-07-14 00:11:22"}
+{"level":"info","message":"[WORKER] Gulir halaman ke bawah (percobaan ke-5/5)...","service":"business-scraper","timestamp":"2026-07-14 00:11:24"}
+{"level":"info","message":"[WORKER] Menemukan total 32 tempat potensial.","service":"business-scraper","timestamp":"2026-07-14 00:11:26"}
+{"level":"info","message":"[WORKER] Memproses item ke-1/32...","service":"business-scraper","timestamp":"2026-07-14 00:11:26"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-1...","service":"business-scraper","timestamp":"2026-07-14 00:11:26"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-1...","service":"business-scraper","timestamp":"2026-07-14 00:11:27"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-14 00:11:27"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"Pempek Lala 26 Ilir\"","service":"business-scraper","timestamp":"2026-07-14 00:11:30"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"Jl. Mujahidin No.23, Talang Semut, Kec. Bukit Kecil, Kota Palembang, Sumatera Selatan 30113\"","service":"business-scraper","timestamp":"2026-07-14 00:11:30"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/Pempek+Lala+26+Ilir/@-2.9910247,104.6829077,13z/data=!4m11!1m3!2m2!1spempek+di+palembang!6e5!3m6!1s0x2e3b760111f6da2d:0xabec104431443d59!8m2!3d-2.9910247!4d104.7550055!15sChNwZW1wZWsgZGkgcGFsZW1iYW5nWhUiE3BlbXBlayBkaSBwYWxlbWJhbmeSARFwZW1wZWtfcmVzdGF1cmFudOABAA!16s%2Fg%2F11f32wlzc6?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-14 00:11:30"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"Pempek Lala 26 Ilir\"...","service":"business-scraper","timestamp":"2026-07-14 00:11:30"}
+{"level":"info","message":"  [DEBUG-DB] Duplikat terdeteksi berdasarkan Nama Bisnis.","service":"business-scraper","timestamp":"2026-07-14 00:11:30"}
+{"level":"info","message":"  [SKIP] Data duplikat terdeteksi di Supabase: \"Pempek Lala 26 Ilir\"","service":"business-scraper","timestamp":"2026-07-14 00:11:30"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-14 00:11:30"}
+{"level":"info","message":"[WORKER] Memproses item ke-2/32...","service":"business-scraper","timestamp":"2026-07-14 00:11:30"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-2...","service":"business-scraper","timestamp":"2026-07-14 00:11:30"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-2...","service":"business-scraper","timestamp":"2026-07-14 00:11:31"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-14 00:11:31"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"Pempek Candy\"","service":"business-scraper","timestamp":"2026-07-14 00:11:34"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"Jl. Jend. Sudirman No.149/8, Sungai Pangeran, Kec. Ilir Tim. I, Kota Palembang, Sumatera Selatan 30126\"","service":"business-scraper","timestamp":"2026-07-14 00:11:34"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/Pempek+Candy/@-2.9910247,104.6829077,13z/data=!4m11!1m3!2m2!1spempek+di+palembang!6e5!3m6!1s0x2e3b76757a5b7ae3:0xd038ad907c71fb81!8m2!3d-2.9744125!4d104.7526988!15sChNwZW1wZWsgZGkgcGFsZW1iYW5nWhUiE3BlbXBlayBkaSBwYWxlbWJhbmeSARFwZW1wZWtfcmVzdGF1cmFudOABAA!16s%2Fg%2F1hm3mcp_j?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-14 00:11:34"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"Pempek Candy\"...","service":"business-scraper","timestamp":"2026-07-14 00:11:34"}
+{"level":"info","message":"  [DEBUG-DB] Duplikat terdeteksi berdasarkan Nama Bisnis.","service":"business-scraper","timestamp":"2026-07-14 00:11:34"}
+{"level":"info","message":"  [SKIP] Data duplikat terdeteksi di Supabase: \"Pempek Candy\"","service":"business-scraper","timestamp":"2026-07-14 00:11:34"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-14 00:11:34"}
+{"level":"info","message":"[WORKER] Memproses item ke-3/32...","service":"business-scraper","timestamp":"2026-07-14 00:11:34"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-3...","service":"business-scraper","timestamp":"2026-07-14 00:11:34"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-3...","service":"business-scraper","timestamp":"2026-07-14 00:11:35"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-14 00:11:35"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"PEMPEK NONY 168 Sudirman\"","service":"business-scraper","timestamp":"2026-07-14 00:11:37"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"Jl. Jend. Sudirman No.952, 20 Ilir D. III, Kec. Ilir Tim. I, Kota Palembang, Sumatera Selatan 30129\"","service":"business-scraper","timestamp":"2026-07-14 00:11:37"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/PEMPEK+NONY+168+Sudirman/@-2.9910247,104.6829077,13z/data=!4m11!1m3!2m2!1spempek+di+palembang!6e5!3m6!1s0x2e3b75d745628fb5:0x6ca90d2f7e7cf34b!8m2!3d-2.9660489!4d104.7470308!15sChNwZW1wZWsgZGkgcGFsZW1iYW5nWhUiE3BlbXBlayBkaSBwYWxlbWJhbmeSARFwZW1wZWtfcmVzdGF1cmFudOABAA!16s%2Fg%2F11bxfy0yh9?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-14 00:11:37"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"PEMPEK NONY 168 Sudirman\"...","service":"business-scraper","timestamp":"2026-07-14 00:11:37"}
+{"level":"info","message":"  [DEBUG-DB] Duplikat terdeteksi berdasarkan Nama Bisnis.","service":"business-scraper","timestamp":"2026-07-14 00:11:38"}
+{"level":"info","message":"  [SKIP] Data duplikat terdeteksi di Supabase: \"PEMPEK NONY 168 Sudirman\"","service":"business-scraper","timestamp":"2026-07-14 00:11:38"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-14 00:11:38"}
+{"level":"info","message":"[WORKER] Memproses item ke-4/32...","service":"business-scraper","timestamp":"2026-07-14 00:11:38"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-4...","service":"business-scraper","timestamp":"2026-07-14 00:11:38"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-4...","service":"business-scraper","timestamp":"2026-07-14 00:11:38"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-14 00:11:38"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"Sentral Kampung Pempek Palembang\"","service":"business-scraper","timestamp":"2026-07-14 00:11:41"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"2Q53+GWH, Jl. Beringin Janggut, Talang Semut, Kec. Bukit Kecil, Kota Palembang, Sumatera Selatan 30135\"","service":"business-scraper","timestamp":"2026-07-14 00:11:41"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/Sentral+Kampung+Pempek+Palembang/@-2.9910247,104.6829077,13z/data=!4m11!1m3!2m2!1spempek+di+palembang!6e5!3m6!1s0x2e3b7600d65d56fb:0xce461af9466676c6!8m2!3d-2.9911786!4d104.7548624!15sChNwZW1wZWsgZGkgcGFsZW1iYW5nWhUiE3BlbXBlayBkaSBwYWxlbWJhbmeSARVpbmRvbmVzaWFuX3Jlc3RhdXJhbnTgAQA!16s%2Fg%2F11ggls0xsy?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-14 00:11:41"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"Sentral Kampung Pempek Palembang\"...","service":"business-scraper","timestamp":"2026-07-14 00:11:41"}
+{"level":"info","message":"  [DEBUG-DB] Duplikat terdeteksi berdasarkan Nama Bisnis.","service":"business-scraper","timestamp":"2026-07-14 00:11:41"}
+{"level":"info","message":"  [SKIP] Data duplikat terdeteksi di Supabase: \"Sentral Kampung Pempek Palembang\"","service":"business-scraper","timestamp":"2026-07-14 00:11:41"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-14 00:11:41"}
+{"level":"info","message":"[WORKER] Memproses item ke-5/32...","service":"business-scraper","timestamp":"2026-07-14 00:11:41"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-5...","service":"business-scraper","timestamp":"2026-07-14 00:11:41"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-5...","service":"business-scraper","timestamp":"2026-07-14 00:11:42"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-14 00:11:42"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"Pempek Ek Dempo 103\"","service":"business-scraper","timestamp":"2026-07-14 00:11:45"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"Jalan Lingkaran No.60-357E, 15 Ilir, Ilir Timur I, Palembang City, South Sumatra 30124\"","service":"business-scraper","timestamp":"2026-07-14 00:11:45"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/Pempek+Ek+Dempo+103/@-2.9910247,104.6829077,13z/data=!4m11!1m3!2m2!1spempek+di+palembang!6e5!3m6!1s0x2e3b760dfb5d25cd:0xd79cf6c487b68da7!8m2!3d-2.9807452!4d104.762984!15sChNwZW1wZWsgZGkgcGFsZW1iYW5nWhUiE3BlbXBlayBkaSBwYWxlbWJhbmeSARFwZW1wZWtfcmVzdGF1cmFudOABAA!16s%2Fg%2F1hm3ylk0t?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-14 00:11:45"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"Pempek Ek Dempo 103\"...","service":"business-scraper","timestamp":"2026-07-14 00:11:45"}
+{"level":"info","message":"  [DEBUG-DB] Duplikat terdeteksi berdasarkan Nama Bisnis.","service":"business-scraper","timestamp":"2026-07-14 00:11:45"}
+{"level":"info","message":"  [SKIP] Data duplikat terdeteksi di Supabase: \"Pempek Ek Dempo 103\"","service":"business-scraper","timestamp":"2026-07-14 00:11:45"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-14 00:11:45"}
+{"level":"info","message":"[WORKER] Memproses item ke-6/32...","service":"business-scraper","timestamp":"2026-07-14 00:11:45"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-6...","service":"business-scraper","timestamp":"2026-07-14 00:11:45"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-6...","service":"business-scraper","timestamp":"2026-07-14 00:11:46"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-14 00:11:46"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"Pempek & Es Kacang Vico ( Depan PIM Mal )\"","service":"business-scraper","timestamp":"2026-07-14 00:11:48"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"Jl. Letkol Iskandar No.541-542, 24 Ilir, Kec. Bukit Kecil, Kota Palembang, Sumatera Selatan 30314\"","service":"business-scraper","timestamp":"2026-07-14 00:11:48"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/Pempek+%26+Es+Kacang+Vico+(+Depan+PIM+Mal+)/@-2.9910247,104.6829077,13z/data=!4m11!1m3!2m2!1spempek+di+palembang!6e5!3m6!1s0x2e3b76084c11b14f:0xa553cbb9b18fbd3c!8m2!3d-2.983899!4d104.7538893!15sChNwZW1wZWsgZGkgcGFsZW1iYW5nWhUiE3BlbXBlayBkaSBwYWxlbWJhbmeSARFwZW1wZWtfcmVzdGF1cmFudOABAA!16s%2Fg%2F11j0svyfd2?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-14 00:11:48"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"Pempek & Es Kacang Vico ( Depan PIM Mal )\"...","service":"business-scraper","timestamp":"2026-07-14 00:11:48"}
+{"level":"info","message":"  [DEBUG-DB] Data baru (tidak duplikat).","service":"business-scraper","timestamp":"2026-07-14 00:11:49"}
+{"level":"info","message":"  [DEBUG] Telepon terekstrak: \"08117107388\"","service":"business-scraper","timestamp":"2026-07-14 00:11:49"}
+{"level":"info","message":"  [DEBUG] Website terekstrak: \"Belum Punya\"","service":"business-scraper","timestamp":"2026-07-14 00:11:49"}
+{"level":"info","message":"  [DEBUG] Instagram terekstrak: \"\"","service":"business-scraper","timestamp":"2026-07-14 00:11:49"}
+{"level":"info","message":"  [DEBUG] Menyimpan data ke Supabase...","service":"business-scraper","timestamp":"2026-07-14 00:11:49"}
+{"level":"info","message":"  [SIMPAN] Berhasil menambang bisnis: \"Pempek & Es Kacang Vico ( Depan PIM Mal )\" | WA: 08117107388 | Web: Belum Punya","service":"business-scraper","timestamp":"2026-07-14 00:11:49"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-14 00:11:49"}
+{"level":"info","message":"[WORKER] Memproses item ke-7/32...","service":"business-scraper","timestamp":"2026-07-14 00:11:49"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-7...","service":"business-scraper","timestamp":"2026-07-14 00:11:49"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-7...","service":"business-scraper","timestamp":"2026-07-14 00:11:50"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-14 00:11:50"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"Pempek Pak Raden\"","service":"business-scraper","timestamp":"2026-07-14 00:11:52"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"Jl. Brigjen HM. Dhani Effendi No.80-82, 24 Ilir, Kec. Bukit Kecil, Kota Palembang, Sumatera Selatan 30127\"","service":"business-scraper","timestamp":"2026-07-14 00:11:52"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/Pempek+Pak+Raden/@-2.9910247,104.6829077,13z/data=!4m11!1m3!2m2!1spempek+di+palembang!6e5!3m6!1s0x2e3b75e150390857:0x36868a9b7390474d!8m2!3d-2.9807788!4d104.7468809!15sChNwZW1wZWsgZGkgcGFsZW1iYW5nWhUiE3BlbXBlayBkaSBwYWxlbWJhbmeSARFwZW1wZWtfcmVzdGF1cmFudOABAA!16s%2Fg%2F11cjg9fb9t?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-14 00:11:52"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"Pempek Pak Raden\"...","service":"business-scraper","timestamp":"2026-07-14 00:11:52"}
+{"level":"info","message":"  [DEBUG-DB] Data baru (tidak duplikat).","service":"business-scraper","timestamp":"2026-07-14 00:11:53"}
+{"level":"info","message":"  [DEBUG] Telepon terekstrak: \"0711375490\"","service":"business-scraper","timestamp":"2026-07-14 00:11:53"}
+{"level":"info","message":"  [DEBUG] Website terekstrak: \"Belum Punya\"","service":"business-scraper","timestamp":"2026-07-14 00:11:53"}
+{"level":"info","message":"  [DEBUG] Instagram terekstrak: \"\"","service":"business-scraper","timestamp":"2026-07-14 00:11:53"}
+{"level":"info","message":"  [DEBUG] Menyimpan data ke Supabase...","service":"business-scraper","timestamp":"2026-07-14 00:11:53"}
+{"level":"info","message":"  [SIMPAN] Berhasil menambang bisnis: \"Pempek Pak Raden\" | WA: 0711375490 | Web: Belum Punya","service":"business-scraper","timestamp":"2026-07-14 00:11:53"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-14 00:11:53"}
+{"level":"info","message":"[WORKER] Memproses item ke-8/32...","service":"business-scraper","timestamp":"2026-07-14 00:11:53"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-8...","service":"business-scraper","timestamp":"2026-07-14 00:11:53"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-8...","service":"business-scraper","timestamp":"2026-07-14 00:11:53"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-14 00:11:54"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"Pempek Chaplin 23 Ilir\"","service":"business-scraper","timestamp":"2026-07-14 00:11:56"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"Jl. Datuk Moh. Akib No.3, 23 Ilir, Kec. Bukit Kecil, Kota Palembang, Sumatera Selatan 30135\"","service":"business-scraper","timestamp":"2026-07-14 00:11:56"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/Pempek+Chaplin+23+Ilir/@-2.9910247,104.6829077,13z/data=!4m11!1m3!2m2!1spempek+di+palembang!6e5!3m6!1s0x2e3b76065ac13829:0xa0b8e6c1d18825d3!8m2!3d-2.9879232!4d104.7558132!15sChNwZW1wZWsgZGkgcGFsZW1iYW5nWhUiE3BlbXBlayBkaSBwYWxlbWJhbmeSARFwZW1wZWtfcmVzdGF1cmFudOABAA!16s%2Fg%2F11g6wz3phw?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-14 00:11:56"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"Pempek Chaplin 23 Ilir\"...","service":"business-scraper","timestamp":"2026-07-14 00:11:56"}
+{"level":"info","message":"  [DEBUG-DB] Data baru (tidak duplikat).","service":"business-scraper","timestamp":"2026-07-14 00:11:56"}
+{"level":"info","message":"  [DEBUG] Telepon terekstrak: \"081279300084\"","service":"business-scraper","timestamp":"2026-07-14 00:11:56"}
+{"level":"info","message":"  [DEBUG] Website terekstrak: \"Belum Punya\"","service":"business-scraper","timestamp":"2026-07-14 00:11:56"}
+{"level":"info","message":"  [DEBUG] Instagram terekstrak: \"\"","service":"business-scraper","timestamp":"2026-07-14 00:11:56"}
+{"level":"info","message":"  [DEBUG] Menyimpan data ke Supabase...","service":"business-scraper","timestamp":"2026-07-14 00:11:56"}
+{"level":"info","message":"  [SIMPAN] Berhasil menambang bisnis: \"Pempek Chaplin 23 Ilir\" | WA: 081279300084 | Web: Belum Punya","service":"business-scraper","timestamp":"2026-07-14 00:11:57"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-14 00:11:57"}
+{"level":"info","message":"[WORKER] Memproses item ke-9/32...","service":"business-scraper","timestamp":"2026-07-14 00:11:57"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-9...","service":"business-scraper","timestamp":"2026-07-14 00:11:57"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-9...","service":"business-scraper","timestamp":"2026-07-14 00:11:57"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-14 00:11:57"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"Pempek Nony 168\"","service":"business-scraper","timestamp":"2026-07-14 00:12:00"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"Jl. MP. Mangkunegara, Suka Maju, Kec. Ilir Tim. II, Kota Palembang, Sumatera Selatan 30961\"","service":"business-scraper","timestamp":"2026-07-14 00:12:00"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/Pempek+Nony+168/@-2.9910247,104.6829077,13z/data=!4m11!1m3!2m2!1spempek+di+palembang!6e5!3m6!1s0x2e3b76bdc098e65b:0x753bb58b79bef3dc!8m2!3d-2.9341671!4d104.7689332!15sChNwZW1wZWsgZGkgcGFsZW1iYW5nWhUiE3BlbXBlayBkaSBwYWxlbWJhbmeSARFwZW1wZWtfcmVzdGF1cmFudOABAA!16s%2Fg%2F1hm20kf07?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-14 00:12:00"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"Pempek Nony 168\"...","service":"business-scraper","timestamp":"2026-07-14 00:12:00"}
+{"level":"info","message":"  [DEBUG-DB] Data baru (tidak duplikat).","service":"business-scraper","timestamp":"2026-07-14 00:12:00"}
+{"level":"info","message":"  [DEBUG] Telepon terekstrak: \"\"","service":"business-scraper","timestamp":"2026-07-14 00:12:00"}
+{"level":"info","message":"  [DEBUG] Website terekstrak: \"http://www.pempeknony168.net/\"","service":"business-scraper","timestamp":"2026-07-14 00:12:00"}
+{"level":"info","message":"  [DEBUG] Instagram terekstrak: \"\"","service":"business-scraper","timestamp":"2026-07-14 00:12:00"}
+{"level":"info","message":"  [DEBUG] Menyimpan data ke Supabase...","service":"business-scraper","timestamp":"2026-07-14 00:12:00"}
+{"level":"info","message":"  [SIMPAN] Berhasil menambang bisnis: \"Pempek Nony 168\" | WA: - | Web: http://www.pempeknony168.net/","service":"business-scraper","timestamp":"2026-07-14 00:12:00"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-14 00:12:00"}
+{"level":"info","message":"[WORKER] Memproses item ke-10/32...","service":"business-scraper","timestamp":"2026-07-14 00:12:00"}
+{"level":"info","message":"  [DEBUG] Menggulir ke item ke-10...","service":"business-scraper","timestamp":"2026-07-14 00:12:00"}
+{"level":"info","message":"  [DEBUG] Mengklik item ke-10...","service":"business-scraper","timestamp":"2026-07-14 00:12:01"}
+{"level":"info","message":"  [DEBUG] Menunggu pemuatan detail panel (mencari h1)...","service":"business-scraper","timestamp":"2026-07-14 00:12:01"}
+{"level":"info","message":"  [DEBUG] Nama terekstrak: \"PEMPEK NONY 168 Radial\"","service":"business-scraper","timestamp":"2026-07-14 00:12:04"}
+{"level":"info","message":"  [DEBUG] Alamat terekstrak: \"Jl. Radial No.24, 24 Ilir, Kec. Bukit Kecil, Kota Palembang, Sumatera Selatan 30123\"","service":"business-scraper","timestamp":"2026-07-14 00:12:04"}
+{"level":"info","message":"  [DEBUG] URL Maps terekstrak: \"https://www.google.com/maps/place/PEMPEK+NONY+168+Radial/@-2.9910247,104.6829077,13z/data=!4m11!1m3!2m2!1spempek+di+palembang!6e5!3m6!1s0x2e3b75e15e5633cb:0xc5f252c21c5abe81!8m2!3d-2.981697!4d104.748312!15sChNwZW1wZWsgZGkgcGFsZW1iYW5nWhUiE3BlbXBlayBkaSBwYWxlbWJhbmeSARFwZW1wZWtfcmVzdGF1cmFudOABAA!16s%2Fg%2F11g6_4z7rb?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D\"","service":"business-scraper","timestamp":"2026-07-14 00:12:04"}
+{"level":"info","message":"  [DEBUG-DB] Mengecek duplikasi data untuk: \"PEMPEK NONY 168 Radial\"...","service":"business-scraper","timestamp":"2026-07-14 00:12:04"}
+{"level":"info","message":"  [DEBUG-DB] Data baru (tidak duplikat).","service":"business-scraper","timestamp":"2026-07-14 00:12:04"}
+{"level":"info","message":"  [DEBUG] Telepon terekstrak: \"081373904377\"","service":"business-scraper","timestamp":"2026-07-14 00:12:04"}
+{"level":"info","message":"  [DEBUG] Website terekstrak: \"https://www.pempeknony168.net/\"","service":"business-scraper","timestamp":"2026-07-14 00:12:04"}
+{"level":"info","message":"  [DEBUG] Instagram terekstrak: \"\"","service":"business-scraper","timestamp":"2026-07-14 00:12:04"}
+{"level":"info","message":"  [DEBUG] Menyimpan data ke Supabase...","service":"business-scraper","timestamp":"2026-07-14 00:12:04"}
+{"level":"info","message":"  [SIMPAN] Berhasil menambang bisnis: \"PEMPEK NONY 168 Radial\" | WA: 081373904377 | Web: https://www.pempeknony168.net/","service":"business-scraper","timestamp":"2026-07-14 00:12:04"}
+{"level":"info","message":"Progress berhasil disimpan: WilayahIdx=undefined, KotaIdx=undefined, KategoriIdx=undefined","service":"business-scraper","timestamp":"2026-07-14 00:12:04"}
+{"level":"info","message":"Scraping selesai! Berhasil mengumpulkan 5 bisnis.","service":"business-scraper","timestamp":"2026-07-14 00:12:04"}
+{"level":"info","message":"Progress scraping berhasil direset ke nilai awal.","service":"business-scraper","timestamp":"2026-07-14 00:12:04"}
+{"level":"info","message":"Mesin browser ditutup. Scraper kembali nonaktif.","service":"business-scraper","timestamp":"2026-07-14 00:12:04"}

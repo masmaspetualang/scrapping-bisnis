@@ -72,13 +72,35 @@ function ModalDetail({ bisnis, onClose }) {
             </div>
             <div>
               <span className="text-slate-400 text-xs font-semibold tracking-wider block mb-1">KESIAPAN WEBSITE</span>
-              <span className={`inline-flex px-2.5 py-1 rounded-lg text-xs font-semibold mt-1 ${
-                bisnis.website_status === 'Sudah Punya' 
-                  ? 'bg-emerald-500/10 text-emerald-400 border border-emerald-500/20' 
-                  : 'bg-amber-500/10 text-amber-450 border border-amber-500/20'
-              }`}>
-                {bisnis.website_status}
-              </span>
+              {(() => {
+                const status = bisnis.website_status;
+                if (!status || status === 'Belum Punya') {
+                  return (
+                    <span className="inline-flex px-2.5 py-1 rounded-lg text-xs font-semibold bg-amber-500/10 text-amber-450 border border-amber-500/20 mt-1">
+                      Belum Punya Website
+                    </span>
+                  );
+                }
+                const isUrl = status.startsWith('http://') || status.startsWith('https://');
+                return (
+                  <div className="flex flex-col gap-1 items-start mt-1">
+                    <span className="inline-flex px-2.5 py-1 rounded-lg text-xs font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+                      Sudah Punya Website
+                    </span>
+                    {isUrl && (
+                      <a
+                        href={status}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-xs text-blue-400 hover:text-blue-300 hover:underline font-semibold"
+                        title={status}
+                      >
+                        Kunjungi Situs Web
+                      </a>
+                    )}
+                  </div>
+                );
+              })()}
             </div>
           </div>
 
